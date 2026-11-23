@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-11-19T12:07:04Z",
+  "as_of": "2026-11-23T12:07:22Z",
   "generated_by": "fed-monitor daily refresh",
   "fed_funds": {
     "target_range_low": 3.75,
     "target_range_high": 4.0,
     "effective_rate": 3.88,
-    "effective_rate_date": "2026-11-16",
+    "effective_rate_date": "2026-11-19",
     "last_decision_date": "2026-10-28",
     "last_decision": "Hold",
     "vote": "10-2",
@@ -27,10 +27,10 @@
     {
       "label": "13-Week Bill",
       "maturity": "13W",
-      "yield_pct": 4.14,
-      "change": 0.01,
-      "change_pct": 0.17,
-      "as_of": "2026-11-18",
+      "yield_pct": 4.12,
+      "change": -0.03,
+      "change_pct": -0.6,
+      "as_of": "2026-11-20",
       "ticker": "^IRX",
       "source": "Perplexity Finance (Yahoo Finance indices)",
       "source_url": "https://finance.yahoo.com/quote/%5EIRX/"
@@ -38,10 +38,10 @@
     {
       "label": "5-Year Note",
       "maturity": "5Y",
-      "yield_pct": 4.88,
-      "change": -0.02,
-      "change_pct": -0.33,
-      "as_of": "2026-11-18",
+      "yield_pct": 4.7,
+      "change": -0.17,
+      "change_pct": -3.39,
+      "as_of": "2026-11-20",
       "ticker": "^FVX",
       "source": "Perplexity Finance (Yahoo Finance indices)",
       "source_url": "https://finance.yahoo.com/quote/%5EFVX/"
@@ -49,10 +49,10 @@
     {
       "label": "10-Year Note",
       "maturity": "10Y",
-      "yield_pct": 5.07,
-      "change": -0.04,
-      "change_pct": -0.71,
-      "as_of": "2026-11-18",
+      "yield_pct": 4.91,
+      "change": -0.14,
+      "change_pct": -2.77,
+      "as_of": "2026-11-20",
       "ticker": "^TNX",
       "source": "Perplexity Finance (Yahoo Finance indices)",
       "source_url": "https://finance.yahoo.com/quote/%5ETNX/"
@@ -60,10 +60,10 @@
     {
       "label": "30-Year Bond",
       "maturity": "30Y",
-      "yield_pct": 5.41,
-      "change": -0.05,
-      "change_pct": -0.82,
-      "as_of": "2026-11-18",
+      "yield_pct": 5.3,
+      "change": -0.1,
+      "change_pct": -1.81,
+      "as_of": "2026-11-20",
       "ticker": "^TYX",
       "source": "Perplexity Finance (Yahoo Finance indices)",
       "source_url": "https://finance.yahoo.com/quote/%5ETYX/"
@@ -128,28 +128,28 @@
   },
   "oil": {
     "wti": {
-      "price_usd": 82.5,
-      "change": 0.19,
-      "change_pct": 0.23,
-      "day_low": 81.69,
-      "day_high": 83.06,
-      "as_of": "2026-11-19",
+      "price_usd": 82.4,
+      "change": -1.01,
+      "change_pct": -1.21,
+      "day_low": 81.94,
+      "day_high": 83.94,
+      "as_of": "2026-11-23",
       "ticker": "CLUSD",
       "source": "Perplexity Finance market data",
       "source_url": "https://finance.yahoo.com/quote/CLUSD/"
     },
     "brent": {
-      "price_usd": 92.21,
-      "change": 0.26,
-      "change_pct": 0.28,
-      "day_low": 91.23,
-      "day_high": 93.05,
-      "as_of": "2026-11-19",
+      "price_usd": 91.27,
+      "change": -1.3,
+      "change_pct": -1.4,
+      "day_low": 90.77,
+      "day_high": 93.1,
+      "as_of": "2026-11-23",
       "ticker": "BZUSD",
       "source": "Perplexity Finance market data",
       "source_url": "https://finance.yahoo.com/quote/BZUSD/"
     },
-    "context": "Crude is roughly flat early Thursday (WTI $82.50, Brent $92.21) after sliding this week; WTI is about 21% below its late-October level.",
+    "context": "Crude fell about 1% early Monday (WTI $82.40, Brent $91.27) amid a broad risk-off selloff; WTI is about 21% below its late-October level.",
     "source": "Perplexity Finance market data",
     "source_url": "https://finance.yahoo.com/"
   },
@@ -158,17 +158,6 @@
       "date_range": "2026-12-08 to 2026-12-09",
       "decision_date": "2026-12-09",
       "market_implied_odds": [
-        {
-          "as_of": "2026-11-13",
-          "hold_pct": 0.0,
-          "hike_pct": 100.0,
-          "hike_25bp_pct": 91.3,
-          "hike_50bp_plus_pct": 8.7,
-          "cut_pct": 0.0,
-          "source": "Investing.com Fed Rate Monitor (fed funds futures)",
-          "source_url": "https://www.investing.com/central-banks/fed-rate-monitor",
-          "note": "91.3% for 25bp (4.00-4.25%), 8.7% for 50bp; no hold priced"
-        },
         {
           "as_of": "2026-11-17",
           "hold_pct": 0.0,
@@ -190,9 +179,20 @@
           "source": "CME FedWatch via InvestmentNews",
           "source_url": "https://www.investmentnews.com/equities/the-fed-came-close-to-an-october-rate-hike-fomc-minutes-show/269079",
           "note": "After October FOMC minutes and Waller's call for 50bp; 91.7% for 25bp, 8.3% for 50bp"
+        },
+        {
+          "as_of": "2026-11-20",
+          "hold_pct": 11.4,
+          "hike_pct": 88.6,
+          "hike_25bp_pct": 88.6,
+          "hike_50bp_plus_pct": 0.0,
+          "cut_pct": 0.0,
+          "source": "CME FedWatch via Yahoo Finance",
+          "source_url": "https://finance.yahoo.com/economy/policy/articles/fed-interest-rate-hike-could-060000462.html",
+          "note": "After a tech-led stock selloff; hold odds jumped from zero to about 11% and 50bp bets were priced out"
         }
       ],
-      "consensus_note": "A December 9 hike is fully priced: after the October minutes on November 18, CME FedWatch showed 91.7% for 25bp and 8.3% for 50bp, with no chance of a hold. The minutes said almost all officials expect further hikes and a couple floated more than 25bp; Waller now favors 50bp, while Williams sees no need for 'dramatic action.' Futures also price roughly 70% odds of another hike in January. The November jobs report (December 4) is the last major release before the meeting.",
+      "consensus_note": "A December 9 quarter-point hike remains the base case, but a tech-led stock selloff on November 20 trimmed bets: CME FedWatch showed 88.6% for 25bp and 11.4% for a hold, with 50bp priced out (it had been about 8-10% earlier in the week). Fed officials including Cook and Paulson still argue for further hikes. October PCE inflation (this week) and the November jobs report (December 4) are the last major releases before the meeting.",
       "economist_forecast": "J.P. Morgan expects a quarter-point hike in December but not a longer hiking cycle; a Reuters poll taken October 16-20 found all 100 economists expect a December hike.",
       "economist_forecast_source_url": "https://www.jpmorgan.com/insights/global-research/economy/fed-rate-cuts",
       "odds_sources": [
@@ -319,6 +319,10 @@
         {
           "source": "CME FedWatch via InvestmentNews",
           "source_url": "https://www.investmentnews.com/equities/the-fed-came-close-to-an-october-rate-hike-fomc-minutes-show/269079"
+        },
+        {
+          "source": "CME FedWatch via Yahoo Finance",
+          "source_url": "https://finance.yahoo.com/economy/policy/articles/fed-interest-rate-hike-could-060000462.html"
         }
       ],
       "year_end_odds": {
@@ -338,15 +342,47 @@
     ],
     "calendar_source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
     "year_end_odds": {
-      "at_least_one_hike_pct": 100.0,
+      "at_least_one_hike_pct": 88.6,
       "at_least_one_cut_pct": 0.5,
-      "as_of": "2026-11-18",
-      "note": "December is the final 2026 meeting; on November 18 CME FedWatch priced no hold: 91.7% for a 25bp hike and 8.3% for 50bp.",
-      "source": "CME FedWatch via InvestmentNews",
-      "source_url": "https://www.investmentnews.com/equities/the-fed-came-close-to-an-october-rate-hike-fomc-minutes-show/269079"
+      "as_of": "2026-11-20",
+      "note": "December is the final 2026 meeting; after the November 20 selloff CME FedWatch priced 88.6% for a 25bp hike and 11.4% for a hold.",
+      "source": "CME FedWatch via Yahoo Finance",
+      "source_url": "https://finance.yahoo.com/economy/policy/articles/fed-interest-rate-hike-could-060000462.html"
     }
   },
   "fed_news": [
+    {
+      "date": "2026-11-20",
+      "headline": "AI-led stock selloff sends Treasury yields sharply lower, trims hike bets",
+      "summary": "The 10-year yield fell back below 5%, on track for its biggest weekly drop since April 2025, as tech shares tumbled; futures briefly priced about an 11% chance of a December hold and dropped 50bp bets.",
+      "source": "Reuters via Fidelity",
+      "url": "https://www.fidelity.com/news/article/us-markets/202611201131RTRSNEWSCOMBINED_L6N4710WA_1",
+      "source_url": "https://www.fidelity.com/news/article/us-markets/202611201131RTRSNEWSCOMBINED_L6N4710WA_1"
+    },
+    {
+      "date": "2026-11-20",
+      "headline": "Cook says policy rate not high enough; Fed lacks 'luxury' of patience",
+      "summary": "Governor Lisa Cook, who dissented in favor of a hike in October, said financial conditions are too accommodative and the Fed 'may be possible to move more rapidly this winter.'",
+      "source": "Federal Reserve; Reuters",
+      "url": "https://www.galvnews.com/news_reuters/business/feds-cook-says-rate-hikes-needed-to-lower-high-inflation/article_c8ddcc10-09e3-535f-95c2-100e6f04ede5.html",
+      "source_url": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm"
+    },
+    {
+      "date": "2026-11-20",
+      "headline": "Final November consumer sentiment 51.5, inflation expectations drop",
+      "summary": "University of Michigan sentiment was revised up to 51.5 (from 51.0 preliminary, 48.0 in October); year-ahead inflation expectations fell to 3.7% from 4.7%.",
+      "source": "University of Michigan",
+      "url": "https://www.sca.isr.umich.edu/",
+      "source_url": "https://www.sca.isr.umich.edu/"
+    },
+    {
+      "date": "2026-11-19",
+      "headline": "Paulson open to back-to-back hikes at a 'deliberate' pace",
+      "summary": "Philadelphia Fed President Anna Paulson said further hikes are needed because inflation is too high and she would consider consecutive increases, but argued for a deliberate pace.",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-20/fed-s-paulson-argues-for-deliberate-rate-hikes-to-tame-inflation",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-11-20/fed-s-paulson-argues-for-deliberate-rate-hikes-to-tame-inflation"
+    },
     {
       "date": "2026-11-18",
       "headline": "October FOMC minutes: hold was a 'close call,' almost all see further hikes",
@@ -921,26 +957,26 @@
   "treasury_source_url": "https://finance.yahoo.com/",
   "consumer_sentiment": {
     "headline": {
-      "value": 51.0,
+      "value": 51.5,
       "prev": 48.0,
       "as_of": "2026-11-30",
-      "label": "Consumer Sentiment Index (Nov prelim.)",
+      "label": "Consumer Sentiment Index (Nov final)",
       "source": "University of Michigan",
       "source_url": "https://www.sca.isr.umich.edu/"
     },
     "current_conditions": {
-      "value": 51.0,
+      "value": 49.4,
       "prev": 46.7,
       "as_of": "2026-11-30",
-      "label": "Current Economic Conditions (Nov prelim.)",
+      "label": "Current Economic Conditions (Nov final)",
       "source": "University of Michigan",
       "source_url": "https://www.sca.isr.umich.edu/"
     },
     "expectations": {
-      "value": 50.9,
+      "value": 52.9,
       "prev": 48.8,
       "as_of": "2026-11-30",
-      "label": "Consumer Expectations (Nov prelim.)",
+      "label": "Consumer Expectations (Nov final)",
       "source": "University of Michigan",
       "source_url": "https://www.sca.isr.umich.edu/"
     },
