@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-11-23T12:07:22Z",
+  "as_of": "2026-11-26T12:07:11Z",
   "generated_by": "fed-monitor daily refresh",
   "fed_funds": {
     "target_range_low": 3.75,
     "target_range_high": 4.0,
     "effective_rate": 3.88,
-    "effective_rate_date": "2026-11-19",
+    "effective_rate_date": "2026-11-23",
     "last_decision_date": "2026-10-28",
     "last_decision": "Hold",
     "vote": "10-2",
@@ -27,10 +27,10 @@
     {
       "label": "13-Week Bill",
       "maturity": "13W",
-      "yield_pct": 4.12,
-      "change": -0.03,
-      "change_pct": -0.6,
-      "as_of": "2026-11-20",
+      "yield_pct": 4.16,
+      "change": -0.01,
+      "change_pct": -0.31,
+      "as_of": "2026-11-25",
       "ticker": "^IRX",
       "source": "Perplexity Finance (Yahoo Finance indices)",
       "source_url": "https://finance.yahoo.com/quote/%5EIRX/"
@@ -38,10 +38,10 @@
     {
       "label": "5-Year Note",
       "maturity": "5Y",
-      "yield_pct": 4.7,
-      "change": -0.17,
-      "change_pct": -3.39,
-      "as_of": "2026-11-20",
+      "yield_pct": 4.66,
+      "change": -0.05,
+      "change_pct": -1.1,
+      "as_of": "2026-11-25",
       "ticker": "^FVX",
       "source": "Perplexity Finance (Yahoo Finance indices)",
       "source_url": "https://finance.yahoo.com/quote/%5EFVX/"
@@ -49,10 +49,10 @@
     {
       "label": "10-Year Note",
       "maturity": "10Y",
-      "yield_pct": 4.91,
-      "change": -0.14,
-      "change_pct": -2.77,
-      "as_of": "2026-11-20",
+      "yield_pct": 4.85,
+      "change": -0.06,
+      "change_pct": -1.14,
+      "as_of": "2026-11-25",
       "ticker": "^TNX",
       "source": "Perplexity Finance (Yahoo Finance indices)",
       "source_url": "https://finance.yahoo.com/quote/%5ETNX/"
@@ -60,10 +60,10 @@
     {
       "label": "30-Year Bond",
       "maturity": "30Y",
-      "yield_pct": 5.3,
-      "change": -0.1,
-      "change_pct": -1.81,
-      "as_of": "2026-11-20",
+      "yield_pct": 5.24,
+      "change": -0.06,
+      "change_pct": -1.08,
+      "as_of": "2026-11-25",
       "ticker": "^TYX",
       "source": "Perplexity Finance (Yahoo Finance indices)",
       "source_url": "https://finance.yahoo.com/quote/%5ETYX/"
@@ -95,25 +95,25 @@
       "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm"
     },
     "pce_yoy": {
-      "value_pct": 3.6,
-      "prev_pct": 3.4,
-      "as_of": "2026-09-30",
+      "value_pct": 3.8,
+      "prev_pct": 3.6,
+      "as_of": "2026-10-31",
       "source": "U.S. Bureau of Economic Analysis",
-      "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-august-2026"
+      "source_url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
     },
     "core_pce_yoy": {
-      "value_pct": 3.1,
-      "prev_pct": 3.0,
-      "as_of": "2026-09-30",
+      "value_pct": 3.3,
+      "prev_pct": 3.1,
+      "as_of": "2026-10-31",
       "source": "U.S. Bureau of Economic Analysis",
-      "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-august-2026"
+      "source_url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
     },
     "pce_mom": {
-      "value_pct": 0.5,
-      "prev_pct": 0.3,
-      "as_of": "2026-09-30",
+      "value_pct": 0.3,
+      "prev_pct": 0.5,
+      "as_of": "2026-10-31",
       "source": "U.S. Bureau of Economic Analysis",
-      "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-august-2026"
+      "source_url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
     },
     "fed_target_pct": 2.0,
     "unemployment_rate": {
@@ -128,28 +128,28 @@
   },
   "oil": {
     "wti": {
-      "price_usd": 82.4,
-      "change": -1.01,
-      "change_pct": -1.21,
-      "day_low": 81.94,
-      "day_high": 83.94,
-      "as_of": "2026-11-23",
+      "price_usd": 84.3,
+      "change": 0.62,
+      "change_pct": 0.74,
+      "day_low": 83.19,
+      "day_high": 85.23,
+      "as_of": "2026-11-26",
       "ticker": "CLUSD",
       "source": "Perplexity Finance market data",
       "source_url": "https://finance.yahoo.com/quote/CLUSD/"
     },
     "brent": {
-      "price_usd": 91.27,
-      "change": -1.3,
-      "change_pct": -1.4,
-      "day_low": 90.77,
-      "day_high": 93.1,
-      "as_of": "2026-11-23",
+      "price_usd": 90.97,
+      "change": -3.64,
+      "change_pct": -3.85,
+      "day_low": 89.77,
+      "day_high": 92.04,
+      "as_of": "2026-11-26",
       "ticker": "BZUSD",
       "source": "Perplexity Finance market data",
       "source_url": "https://finance.yahoo.com/quote/BZUSD/"
     },
-    "context": "Crude fell about 1% early Monday (WTI $82.40, Brent $91.27) amid a broad risk-off selloff; WTI is about 21% below its late-October level.",
+    "context": "Thin Thanksgiving trading: WTI edged up to $84.30 while Brent fell about 4% to $90.97; WTI remains about 19% below its late-October level.",
     "source": "Perplexity Finance market data",
     "source_url": "https://finance.yahoo.com/"
   },
@@ -158,28 +158,6 @@
       "date_range": "2026-12-08 to 2026-12-09",
       "decision_date": "2026-12-09",
       "market_implied_odds": [
-        {
-          "as_of": "2026-11-17",
-          "hold_pct": 0.0,
-          "hike_pct": 100.0,
-          "hike_25bp_pct": 95.0,
-          "hike_50bp_plus_pct": 5.0,
-          "cut_pct": 0.0,
-          "source": "CME FedWatch via Yahoo Finance",
-          "source_url": "https://finance.yahoo.com/economy/policy/articles/traders-now-see-95-chance-140829501.html",
-          "note": "About 95% for 25bp at the Nov 17 close, remainder on 50bp"
-        },
-        {
-          "as_of": "2026-11-18",
-          "hold_pct": 0.0,
-          "hike_pct": 100.0,
-          "hike_25bp_pct": 91.7,
-          "hike_50bp_plus_pct": 8.3,
-          "cut_pct": 0.0,
-          "source": "CME FedWatch via InvestmentNews",
-          "source_url": "https://www.investmentnews.com/equities/the-fed-came-close-to-an-october-rate-hike-fomc-minutes-show/269079",
-          "note": "After October FOMC minutes and Waller's call for 50bp; 91.7% for 25bp, 8.3% for 50bp"
-        },
         {
           "as_of": "2026-11-20",
           "hold_pct": 11.4,
@@ -190,9 +168,31 @@
           "source": "CME FedWatch via Yahoo Finance",
           "source_url": "https://finance.yahoo.com/economy/policy/articles/fed-interest-rate-hike-could-060000462.html",
           "note": "After a tech-led stock selloff; hold odds jumped from zero to about 11% and 50bp bets were priced out"
+        },
+        {
+          "as_of": "2026-11-23",
+          "hold_pct": 8.6,
+          "hike_pct": 91.4,
+          "hike_25bp_pct": 91.4,
+          "hike_50bp_plus_pct": 0.0,
+          "cut_pct": 0.0,
+          "source": "CME FedWatch via WorldAttention",
+          "source_url": "https://worldattention.com/wire/4503599627403644",
+          "note": "91.4% for 25bp, 8.6% hold"
+        },
+        {
+          "as_of": "2026-11-25",
+          "hold_pct": 2.2,
+          "hike_pct": 97.8,
+          "hike_25bp_pct": 97.8,
+          "hike_50bp_plus_pct": 0.0,
+          "cut_pct": 0.0,
+          "source": "CME FedWatch via investin.news",
+          "source_url": "https://investin.news/newsfeeds/flash/f-d910c3f0e2e5ba5f",
+          "note": "After October PCE (3.8% headline, 3.3% core); 97.8% for 25bp, 2.2% hold"
         }
       ],
-      "consensus_note": "A December 9 quarter-point hike remains the base case, but a tech-led stock selloff on November 20 trimmed bets: CME FedWatch showed 88.6% for 25bp and 11.4% for a hold, with 50bp priced out (it had been about 8-10% earlier in the week). Fed officials including Cook and Paulson still argue for further hikes. October PCE inflation (this week) and the November jobs report (December 4) are the last major releases before the meeting.",
+      "consensus_note": "A December 9 quarter-point hike is near-certain: after October PCE inflation rose to 3.8% (core 3.3%, above forecasts) and Q3 GDP was revised up to 4.3%, CME FedWatch showed 97.8% for 25bp and 2.2% for a hold. Hold odds had briefly reached about 11% after the November 20 stock selloff; 50bp bets remain priced out. The November jobs report (December 4) is the last major release before the meeting.",
       "economist_forecast": "J.P. Morgan expects a quarter-point hike in December but not a longer hiking cycle; a Reuters poll taken October 16-20 found all 100 economists expect a December hike.",
       "economist_forecast_source_url": "https://www.jpmorgan.com/insights/global-research/economy/fed-rate-cuts",
       "odds_sources": [
@@ -323,6 +323,14 @@
         {
           "source": "CME FedWatch via Yahoo Finance",
           "source_url": "https://finance.yahoo.com/economy/policy/articles/fed-interest-rate-hike-could-060000462.html"
+        },
+        {
+          "source": "CME FedWatch via WorldAttention",
+          "source_url": "https://worldattention.com/wire/4503599627403644"
+        },
+        {
+          "source": "CME FedWatch via investin.news",
+          "source_url": "https://investin.news/newsfeeds/flash/f-d910c3f0e2e5ba5f"
         }
       ],
       "year_end_odds": {
@@ -342,15 +350,23 @@
     ],
     "calendar_source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
     "year_end_odds": {
-      "at_least_one_hike_pct": 88.6,
+      "at_least_one_hike_pct": 97.8,
       "at_least_one_cut_pct": 0.5,
-      "as_of": "2026-11-20",
-      "note": "December is the final 2026 meeting; after the November 20 selloff CME FedWatch priced 88.6% for a 25bp hike and 11.4% for a hold.",
-      "source": "CME FedWatch via Yahoo Finance",
-      "source_url": "https://finance.yahoo.com/economy/policy/articles/fed-interest-rate-hike-could-060000462.html"
+      "as_of": "2026-11-25",
+      "note": "December is the final 2026 meeting; after October PCE on November 25, CME FedWatch priced 97.8% for a 25bp hike and 2.2% for a hold.",
+      "source": "CME FedWatch via investin.news",
+      "source_url": "https://investin.news/newsfeeds/flash/f-d910c3f0e2e5ba5f"
     }
   },
   "fed_news": [
+    {
+      "date": "2026-11-25",
+      "headline": "October PCE inflation rises to 3.8%, core 3.3%; Q3 GDP revised up to 4.3%",
+      "summary": "The Fed's preferred gauge rose 0.3% in October (September 0.5%); core PCE climbed to 3.3% year over year, above the 3.2% forecast and the highest since 2023. Third-quarter growth was revised up to a 4.3% annual rate, reinforcing expectations of hikes into early 2027.",
+      "source": "Reuters; CNBC",
+      "url": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html",
+      "source_url": "https://www.reuters.com/business/us-inflation-rises-further-october-2026-11-25/"
+    },
     {
       "date": "2026-11-20",
       "headline": "AI-led stock selloff sends Treasury yields sharply lower, trims hike bets",
