@@ -1,6 +1,6 @@
 {
   "note": "Static snapshot of published Reuters economist poll results and market-implied odds context. Refreshed periodically by the maintainer (not live-fetched at runtime) because no free real-time API exists for Reuters/FactSet consensus data. Each entry cites its source article.",
-  "last_curated": "2026-11-30",
+  "last_curated": "2026-12-03",
   "snapshots": [
     {
       "poll_date": "2026-03-26",
@@ -483,6 +483,21 @@
       "urls": [
         "https://www.investing.com/analysis/feds-december-rate-hike-is-priced-in-but-january-remains-uncertain-200692473",
         "https://finance.yahoo.com/economy/policy/articles/fed-enters-blackout-period-weekend-154735339.html"
+      ]
+    },
+    {
+      "as_of": "2026-12-02",
+      "meeting": "2026-12-09",
+      "hike_odds_pct": 100.0,
+      "hold_odds_pct": 0.0,
+      "hike_25bp_pct": 91.5,
+      "hike_50bp_pct": 8.5,
+      "year_end_at_least_one_hike_pct": 100.0,
+      "source": "CME FedWatch via CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/treasury-yields-bonds-fed.html",
+      "urls": [
+        "https://www.cnbc.com/2026/12/02/treasury-yields-bonds-fed.html",
+        "https://www.morningstar.com/economy/november-jobs-report-expected-show-slower-steady-hiring"
       ]
     }
   ],

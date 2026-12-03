@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-11-30T12:01:49Z",
+  "as_of": "2026-12-03T12:01:55Z",
   "generated_by": "fed-monitor daily refresh",
   "fed_funds": {
     "target_range_low": 3.75,
     "target_range_high": 4.0,
-    "effective_rate": 3.88,
-    "effective_rate_date": "2026-11-25",
+    "effective_rate": 3.89,
+    "effective_rate_date": "2026-12-01",
     "last_decision_date": "2026-10-28",
     "last_decision": "Hold",
     "vote": "10-2",
@@ -27,10 +27,10 @@
     {
       "label": "13-Week Bill",
       "maturity": "13W",
-      "yield_pct": 4.15,
-      "change": 0.0,
-      "change_pct": -0.05,
-      "as_of": "2026-11-27",
+      "yield_pct": 4.21,
+      "change": 0.01,
+      "change_pct": 0.19,
+      "as_of": "2026-12-02",
       "ticker": "^IRX",
       "source": "Perplexity Finance (Yahoo Finance indices)",
       "source_url": "https://finance.yahoo.com/quote/%5EIRX/"
@@ -38,10 +38,10 @@
     {
       "label": "5-Year Note",
       "maturity": "5Y",
-      "yield_pct": 4.75,
-      "change": 0.09,
-      "change_pct": 1.85,
-      "as_of": "2026-11-27",
+      "yield_pct": 4.92,
+      "change": 0.03,
+      "change_pct": 0.65,
+      "as_of": "2026-12-02",
       "ticker": "^FVX",
       "source": "Perplexity Finance (Yahoo Finance indices)",
       "source_url": "https://finance.yahoo.com/quote/%5EFVX/"
@@ -49,10 +49,10 @@
     {
       "label": "10-Year Note",
       "maturity": "10Y",
-      "yield_pct": 4.94,
-      "change": 0.09,
-      "change_pct": 1.84,
-      "as_of": "2026-11-27",
+      "yield_pct": 5.08,
+      "change": 0.02,
+      "change_pct": 0.46,
+      "as_of": "2026-12-02",
       "ticker": "^TNX",
       "source": "Perplexity Finance (Yahoo Finance indices)",
       "source_url": "https://finance.yahoo.com/quote/%5ETNX/"
@@ -60,10 +60,10 @@
     {
       "label": "30-Year Bond",
       "maturity": "30Y",
-      "yield_pct": 5.33,
-      "change": 0.09,
-      "change_pct": 1.74,
-      "as_of": "2026-11-27",
+      "yield_pct": 5.42,
+      "change": 0.01,
+      "change_pct": 0.2,
+      "as_of": "2026-12-02",
       "ticker": "^TYX",
       "source": "Perplexity Finance (Yahoo Finance indices)",
       "source_url": "https://finance.yahoo.com/quote/%5ETYX/"
@@ -128,28 +128,28 @@
   },
   "oil": {
     "wti": {
-      "price_usd": 83.35,
-      "change": 0.02,
-      "change_pct": 0.02,
-      "day_low": 82.72,
-      "day_high": 84.54,
-      "as_of": "2026-11-30",
+      "price_usd": 85.57,
+      "change": -1.42,
+      "change_pct": -1.63,
+      "day_low": 85.22,
+      "day_high": 87.52,
+      "as_of": "2026-12-03",
       "ticker": "CLUSD",
       "source": "Perplexity Finance market data",
       "source_url": "https://finance.yahoo.com/quote/CLUSD/"
     },
     "brent": {
-      "price_usd": 91.26,
-      "change": 0.5,
-      "change_pct": 0.55,
-      "day_low": 90.21,
-      "day_high": 92.4,
-      "as_of": "2026-11-30",
+      "price_usd": 93.81,
+      "change": -1.52,
+      "change_pct": -1.59,
+      "day_low": 93.42,
+      "day_high": 95.95,
+      "as_of": "2026-12-03",
       "ticker": "BZUSD",
       "source": "Perplexity Finance market data",
       "source_url": "https://finance.yahoo.com/quote/BZUSD/"
     },
-    "context": "Crude is steady early Monday (WTI $83.35, Brent $91.26); WTI ends November about 20% below its late-October level.",
+    "context": "Crude slipped about 1.6% early Thursday (WTI $85.57, Brent $93.81) after a rise earlier in the week that helped push Treasury yields back above 5%.",
     "source": "Perplexity Finance market data",
     "source_url": "https://finance.yahoo.com/"
   },
@@ -158,28 +158,6 @@
       "date_range": "2026-12-08 to 2026-12-09",
       "decision_date": "2026-12-09",
       "market_implied_odds": [
-        {
-          "as_of": "2026-11-23",
-          "hold_pct": 8.6,
-          "hike_pct": 91.4,
-          "hike_25bp_pct": 91.4,
-          "hike_50bp_plus_pct": 0.0,
-          "cut_pct": 0.0,
-          "source": "CME FedWatch via WorldAttention",
-          "source_url": "https://worldattention.com/wire/4503599627403644",
-          "note": "91.4% for 25bp, 8.6% hold"
-        },
-        {
-          "as_of": "2026-11-25",
-          "hold_pct": 2.2,
-          "hike_pct": 97.8,
-          "hike_25bp_pct": 97.8,
-          "hike_50bp_plus_pct": 0.0,
-          "cut_pct": 0.0,
-          "source": "CME FedWatch via investin.news",
-          "source_url": "https://investin.news/newsfeeds/flash/f-d910c3f0e2e5ba5f",
-          "note": "After October PCE (3.8% headline, 3.3% core); 97.8% for 25bp, 2.2% hold"
-        },
         {
           "as_of": "2026-11-27",
           "hold_pct": 0.8,
@@ -190,9 +168,20 @@
           "source": "CME FedWatch via Investing.com",
           "source_url": "https://www.investing.com/analysis/feds-december-rate-hike-is-priced-in-but-january-remains-uncertain-200692473",
           "note": "99.2% for 25bp to 4.00-4.25%; about 64% odds of at least one more hike by January"
+        },
+        {
+          "as_of": "2026-12-02",
+          "hold_pct": 0.0,
+          "hike_pct": 100.0,
+          "hike_25bp_pct": 91.5,
+          "hike_50bp_plus_pct": 8.5,
+          "cut_pct": 0.0,
+          "source": "CME FedWatch via CNBC",
+          "source_url": "https://www.cnbc.com/2026/12/02/treasury-yields-bonds-fed.html",
+          "note": "91.5% for 25bp, 8.5% for 50bp ahead of the November jobs report"
         }
       ],
-      "consensus_note": "A December 9 quarter-point hike to 4.00%-4.25% is essentially fully priced: CME FedWatch showed 99.2% on November 27, after hot October PCE data. Fed officials entered their pre-meeting blackout period on November 28, and attention has shifted to January, where futures price roughly 64% odds of a second hike. The November jobs report (December 4) is the last major release before the meeting.",
+      "consensus_note": "A December 9 hike is fully priced: on December 2, CME FedWatch showed 91.5% for 25bp to 4.00%-4.25% and 8.5% for 50bp, as strong manufacturing data and higher oil pushed the 10-year yield back above 5%. Fed officials are in their blackout period. The November jobs report (December 4, consensus about 90,000 jobs and 4.1% unemployment) is the last major release before the meeting and is expected to move January odds more than December's.",
       "economist_forecast": "J.P. Morgan expects a quarter-point hike in December but not a longer hiking cycle; a Reuters poll taken October 16-20 found all 100 economists expect a December hike.",
       "economist_forecast_source_url": "https://www.jpmorgan.com/insights/global-research/economy/fed-rate-cuts",
       "odds_sources": [
@@ -335,6 +324,10 @@
         {
           "source": "CME FedWatch via Investing.com",
           "source_url": "https://www.investing.com/analysis/feds-december-rate-hike-is-priced-in-but-january-remains-uncertain-200692473"
+        },
+        {
+          "source": "CME FedWatch via CNBC",
+          "source_url": "https://www.cnbc.com/2026/12/02/treasury-yields-bonds-fed.html"
         }
       ],
       "year_end_odds": {
@@ -354,15 +347,23 @@
     ],
     "calendar_source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
     "year_end_odds": {
-      "at_least_one_hike_pct": 99.2,
+      "at_least_one_hike_pct": 100.0,
       "at_least_one_cut_pct": 0.5,
-      "as_of": "2026-11-27",
-      "note": "December is the final 2026 meeting; on November 27 CME FedWatch priced 99.2% for a 25bp hike and 0.8% for a hold.",
-      "source": "CME FedWatch via Investing.com",
-      "source_url": "https://www.investing.com/analysis/feds-december-rate-hike-is-priced-in-but-january-remains-uncertain-200692473"
+      "as_of": "2026-12-02",
+      "note": "December is the final 2026 meeting; on December 2 CME FedWatch priced no hold: 91.5% for a 25bp hike and 8.5% for 50bp.",
+      "source": "CME FedWatch via CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/02/treasury-yields-bonds-fed.html"
     }
   },
   "fed_news": [
+    {
+      "date": "2026-12-02",
+      "headline": "10-year yield holds above 5% ahead of jobs report; 50bp odds edge back up",
+      "summary": "Treasury yields rose for a fourth day after strong manufacturing data and higher oil; CME FedWatch put a 50bp December hike at 8.5%, and markets price about three hikes in total by mid-2027.",
+      "source": "CNBC; Reuters via Fidelity",
+      "url": "https://www.cnbc.com/2026/12/02/treasury-yields-bonds-fed.html",
+      "source_url": "https://www.fidelity.com/news/article/us-markets/202612021529RTRSNEWSCOMBINED_L6N47D163_1"
+    },
     {
       "date": "2026-11-28",
       "headline": "Fed enters pre-meeting blackout with December hike fully priced",
