@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-12-03T12:01:55Z",
+  "as_of": "2026-12-07T12:02:09Z",
   "generated_by": "fed-monitor daily refresh",
   "fed_funds": {
     "target_range_low": 3.75,
     "target_range_high": 4.0,
     "effective_rate": 3.89,
-    "effective_rate_date": "2026-12-01",
+    "effective_rate_date": "2026-12-03",
     "last_decision_date": "2026-10-28",
     "last_decision": "Hold",
     "vote": "10-2",
@@ -27,10 +27,10 @@
     {
       "label": "13-Week Bill",
       "maturity": "13W",
-      "yield_pct": 4.21,
+      "yield_pct": 4.22,
       "change": 0.01,
-      "change_pct": 0.19,
-      "as_of": "2026-12-02",
+      "change_pct": 0.12,
+      "as_of": "2026-12-04",
       "ticker": "^IRX",
       "source": "Perplexity Finance (Yahoo Finance indices)",
       "source_url": "https://finance.yahoo.com/quote/%5EIRX/"
@@ -38,10 +38,10 @@
     {
       "label": "5-Year Note",
       "maturity": "5Y",
-      "yield_pct": 4.92,
-      "change": 0.03,
-      "change_pct": 0.65,
-      "as_of": "2026-12-02",
+      "yield_pct": 4.86,
+      "change": -0.06,
+      "change_pct": -1.3,
+      "as_of": "2026-12-04",
       "ticker": "^FVX",
       "source": "Perplexity Finance (Yahoo Finance indices)",
       "source_url": "https://finance.yahoo.com/quote/%5EFVX/"
@@ -49,10 +49,10 @@
     {
       "label": "10-Year Note",
       "maturity": "10Y",
-      "yield_pct": 5.08,
-      "change": 0.02,
-      "change_pct": 0.46,
-      "as_of": "2026-12-02",
+      "yield_pct": 5.02,
+      "change": -0.05,
+      "change_pct": -1.06,
+      "as_of": "2026-12-04",
       "ticker": "^TNX",
       "source": "Perplexity Finance (Yahoo Finance indices)",
       "source_url": "https://finance.yahoo.com/quote/%5ETNX/"
@@ -60,10 +60,10 @@
     {
       "label": "30-Year Bond",
       "maturity": "30Y",
-      "yield_pct": 5.42,
-      "change": 0.01,
-      "change_pct": 0.2,
-      "as_of": "2026-12-02",
+      "yield_pct": 5.38,
+      "change": -0.04,
+      "change_pct": -0.74,
+      "as_of": "2026-12-04",
       "ticker": "^TYX",
       "source": "Perplexity Finance (Yahoo Finance indices)",
       "source_url": "https://finance.yahoo.com/quote/%5ETYX/"
@@ -117,9 +117,9 @@
     },
     "fed_target_pct": 2.0,
     "unemployment_rate": {
-      "value_pct": 4.1,
-      "prev_pct": 4.2,
-      "as_of": "2026-10-31",
+      "value_pct": 4.0,
+      "prev_pct": 4.1,
+      "as_of": "2026-11-30",
       "source": "U.S. Bureau of Labor Statistics",
       "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm"
     },
@@ -128,28 +128,28 @@
   },
   "oil": {
     "wti": {
-      "price_usd": 85.57,
-      "change": -1.42,
-      "change_pct": -1.63,
-      "day_low": 85.22,
-      "day_high": 87.52,
-      "as_of": "2026-12-03",
+      "price_usd": 83.06,
+      "change": -0.01,
+      "change_pct": -0.01,
+      "day_low": 82.85,
+      "day_high": 84.85,
+      "as_of": "2026-12-07",
       "ticker": "CLUSD",
       "source": "Perplexity Finance market data",
       "source_url": "https://finance.yahoo.com/quote/CLUSD/"
     },
     "brent": {
-      "price_usd": 93.81,
-      "change": -1.52,
-      "change_pct": -1.59,
-      "day_low": 93.42,
-      "day_high": 95.95,
-      "as_of": "2026-12-03",
+      "price_usd": 91.72,
+      "change": 0.09,
+      "change_pct": 0.1,
+      "day_low": 91.22,
+      "day_high": 93.5,
+      "as_of": "2026-12-07",
       "ticker": "BZUSD",
       "source": "Perplexity Finance market data",
       "source_url": "https://finance.yahoo.com/quote/BZUSD/"
     },
-    "context": "Crude slipped about 1.6% early Thursday (WTI $85.57, Brent $93.81) after a rise earlier in the week that helped push Treasury yields back above 5%.",
+    "context": "Crude is roughly flat early Monday (WTI $83.06, Brent $91.72), down about 3% from last Thursday and about 20% below late October's peak.",
     "source": "Perplexity Finance market data",
     "source_url": "https://finance.yahoo.com/"
   },
@@ -158,17 +158,6 @@
       "date_range": "2026-12-08 to 2026-12-09",
       "decision_date": "2026-12-09",
       "market_implied_odds": [
-        {
-          "as_of": "2026-11-27",
-          "hold_pct": 0.8,
-          "hike_pct": 99.2,
-          "hike_25bp_pct": 99.2,
-          "hike_50bp_plus_pct": 0.0,
-          "cut_pct": 0.0,
-          "source": "CME FedWatch via Investing.com",
-          "source_url": "https://www.investing.com/analysis/feds-december-rate-hike-is-priced-in-but-january-remains-uncertain-200692473",
-          "note": "99.2% for 25bp to 4.00-4.25%; about 64% odds of at least one more hike by January"
-        },
         {
           "as_of": "2026-12-02",
           "hold_pct": 0.0,
@@ -179,9 +168,20 @@
           "source": "CME FedWatch via CNBC",
           "source_url": "https://www.cnbc.com/2026/12/02/treasury-yields-bonds-fed.html",
           "note": "91.5% for 25bp, 8.5% for 50bp ahead of the November jobs report"
+        },
+        {
+          "as_of": "2026-12-04",
+          "hold_pct": 0.0,
+          "hike_pct": 100.0,
+          "hike_25bp_pct": 95.6,
+          "hike_50bp_plus_pct": 4.4,
+          "cut_pct": 0.0,
+          "source": "CME FedWatch via Seoul Economic Daily",
+          "source_url": "https://en.sedaily.com/world/2026/12/07/fed-seen-raising-rates-again-with-three-hikes-possible-by",
+          "note": "95.6% for 25bp, 4.4% for 50bp after the weak November jobs report (-6,000 payrolls)"
         }
       ],
-      "consensus_note": "A December 9 hike is fully priced: on December 2, CME FedWatch showed 91.5% for 25bp to 4.00%-4.25% and 8.5% for 50bp, as strong manufacturing data and higher oil pushed the 10-year yield back above 5%. Fed officials are in their blackout period. The November jobs report (December 4, consensus about 90,000 jobs and 4.1% unemployment) is the last major release before the meeting and is expected to move January odds more than December's.",
+      "consensus_note": "A December 9 hike is fully priced. After the November jobs report showed payrolls falling by 6,000 and unemployment slipping to 4.0%, CME FedWatch put a 25bp hike to 4.00%-4.25% at 95.6% and a 50bp hike at 4.4%, down from 8.5% on December 2. Futures now price about two more hikes in 2027 instead of three. The meeting runs December 8-9; the decision, new projections, and Chair Warsh's press conference come Wednesday.",
       "economist_forecast": "J.P. Morgan expects a quarter-point hike in December but not a longer hiking cycle; a Reuters poll taken October 16-20 found all 100 economists expect a December hike.",
       "economist_forecast_source_url": "https://www.jpmorgan.com/insights/global-research/economy/fed-rate-cuts",
       "odds_sources": [
@@ -328,6 +328,10 @@
         {
           "source": "CME FedWatch via CNBC",
           "source_url": "https://www.cnbc.com/2026/12/02/treasury-yields-bonds-fed.html"
+        },
+        {
+          "source": "CME FedWatch via Seoul Economic Daily",
+          "source_url": "https://en.sedaily.com/world/2026/12/07/fed-seen-raising-rates-again-with-three-hikes-possible-by"
         }
       ],
       "year_end_odds": {
@@ -349,13 +353,29 @@
     "year_end_odds": {
       "at_least_one_hike_pct": 100.0,
       "at_least_one_cut_pct": 0.5,
-      "as_of": "2026-12-02",
-      "note": "December is the final 2026 meeting; on December 2 CME FedWatch priced no hold: 91.5% for a 25bp hike and 8.5% for 50bp.",
-      "source": "CME FedWatch via CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/02/treasury-yields-bonds-fed.html"
+      "as_of": "2026-12-04",
+      "note": "December is the final 2026 meeting; after the December 4 jobs report CME FedWatch priced no hold: 95.6% for a 25bp hike and 4.4% for 50bp.",
+      "source": "CME FedWatch via Seoul Economic Daily",
+      "source_url": "https://en.sedaily.com/world/2026/12/07/fed-seen-raising-rates-again-with-three-hikes-possible-by"
     }
   },
   "fed_news": [
+    {
+      "date": "2026-12-04",
+      "headline": "November payrolls fall 6,000; unemployment dips to 4.0%",
+      "summary": "Payrolls unexpectedly fell and September-October were revised down 78,000, but markets still price a December hike; odds of a 50bp move faded and futures now see two 2027 hikes instead of three.",
+      "source": "CNBC; Reuters via Finance & Commerce",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "source_url": "https://finance-commerce.com/2026/12/us-payrolls-fall-november-labor-market-growth-slows/"
+    },
+    {
+      "date": "2026-12-04",
+      "headline": "Consumer sentiment rises to 10-month high in December",
+      "summary": "The University of Michigan's preliminary index rose to 55.7 from 51.5, beating forecasts; year-ahead inflation expectations eased to 3.5%.",
+      "source": "University of Michigan",
+      "url": "https://www.sca.isr.umich.edu/",
+      "source_url": "https://www.sca.isr.umich.edu/"
+    },
     {
       "date": "2026-12-02",
       "headline": "10-year yield holds above 5% ahead of jobs report; 50bp odds edge back up",
@@ -986,26 +1006,26 @@
   "treasury_source_url": "https://finance.yahoo.com/",
   "consumer_sentiment": {
     "headline": {
-      "value": 51.5,
-      "prev": 48.0,
-      "as_of": "2026-11-30",
-      "label": "Consumer Sentiment Index (Nov final)",
+      "value": 55.7,
+      "prev": 51.5,
+      "as_of": "2026-12-31",
+      "label": "Consumer Sentiment Index (Dec prelim.)",
       "source": "University of Michigan",
       "source_url": "https://www.sca.isr.umich.edu/"
     },
     "current_conditions": {
-      "value": 49.4,
-      "prev": 46.7,
-      "as_of": "2026-11-30",
-      "label": "Current Economic Conditions (Nov final)",
+      "value": 50.8,
+      "prev": 49.4,
+      "as_of": "2026-12-31",
+      "label": "Current Economic Conditions (Dec prelim.)",
       "source": "University of Michigan",
       "source_url": "https://www.sca.isr.umich.edu/"
     },
     "expectations": {
-      "value": 52.9,
-      "prev": 48.8,
-      "as_of": "2026-11-30",
-      "label": "Consumer Expectations (Nov final)",
+      "value": 58.8,
+      "prev": 52.9,
+      "as_of": "2026-12-31",
+      "label": "Consumer Expectations (Dec prelim.)",
       "source": "University of Michigan",
       "source_url": "https://www.sca.isr.umich.edu/"
     },
