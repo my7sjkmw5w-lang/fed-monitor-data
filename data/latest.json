@@ -1,25 +1,22 @@
 {
-  "as_of": "2026-12-07T12:02:09Z",
+  "as_of": "2026-12-10T12:02:21Z",
   "generated_by": "fed-monitor daily refresh",
   "fed_funds": {
-    "target_range_low": 3.75,
-    "target_range_high": 4.0,
+    "target_range_low": 4.0,
+    "target_range_high": 4.25,
     "effective_rate": 3.89,
-    "effective_rate_date": "2026-12-03",
-    "last_decision_date": "2026-10-28",
-    "last_decision": "Hold",
-    "vote": "10-2",
-    "dissents": [
-      "Lisa D. Cook (preferred +25bp)",
-      "Beth M. Hammack (preferred +25bp)"
-    ],
-    "consecutive_holds": 1,
-    "iorb_rate": 3.9,
-    "primary_credit_rate": 4.0,
-    "prime_rate_est": 7.0,
+    "effective_rate_date": "2026-12-08",
+    "last_decision_date": "2026-12-09",
+    "last_decision": "Raise",
+    "vote": "12-0",
+    "dissents": [],
+    "consecutive_holds": 0,
+    "iorb_rate": 4.15,
+    "primary_credit_rate": 4.25,
+    "prime_rate_est": 7.25,
     "chair": "Kevin Warsh",
-    "source": "Federal Reserve FOMC statement, Oct 28, 2026",
-    "source_url": "https://www.newyorkfed.org/medialibrary/media/markets/fomc-statement-20261028.pdf",
+    "source": "Federal Reserve FOMC statement, Dec 9, 2026",
+    "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
     "effective_rate_source": "Federal Reserve Bank of New York",
     "effective_rate_source_url": "https://www.newyorkfed.org/markets/reference-rates/effr"
   },
@@ -27,10 +24,10 @@
     {
       "label": "13-Week Bill",
       "maturity": "13W",
-      "yield_pct": 4.22,
-      "change": 0.01,
-      "change_pct": 0.12,
-      "as_of": "2026-12-04",
+      "yield_pct": 4.24,
+      "change": 0.0,
+      "change_pct": -0.09,
+      "as_of": "2026-12-09",
       "ticker": "^IRX",
       "source": "Perplexity Finance (Yahoo Finance indices)",
       "source_url": "https://finance.yahoo.com/quote/%5EIRX/"
@@ -38,10 +35,10 @@
     {
       "label": "5-Year Note",
       "maturity": "5Y",
-      "yield_pct": 4.86,
-      "change": -0.06,
-      "change_pct": -1.3,
-      "as_of": "2026-12-04",
+      "yield_pct": 4.78,
+      "change": -0.07,
+      "change_pct": -1.44,
+      "as_of": "2026-12-09",
       "ticker": "^FVX",
       "source": "Perplexity Finance (Yahoo Finance indices)",
       "source_url": "https://finance.yahoo.com/quote/%5EFVX/"
@@ -49,10 +46,10 @@
     {
       "label": "10-Year Note",
       "maturity": "10Y",
-      "yield_pct": 5.02,
-      "change": -0.05,
-      "change_pct": -1.06,
-      "as_of": "2026-12-04",
+      "yield_pct": 4.94,
+      "change": -0.07,
+      "change_pct": -1.34,
+      "as_of": "2026-12-09",
       "ticker": "^TNX",
       "source": "Perplexity Finance (Yahoo Finance indices)",
       "source_url": "https://finance.yahoo.com/quote/%5ETNX/"
@@ -60,10 +57,10 @@
     {
       "label": "30-Year Bond",
       "maturity": "30Y",
-      "yield_pct": 5.38,
-      "change": -0.04,
-      "change_pct": -0.74,
-      "as_of": "2026-12-04",
+      "yield_pct": 5.31,
+      "change": -0.05,
+      "change_pct": -1.02,
+      "as_of": "2026-12-09",
       "ticker": "^TYX",
       "source": "Perplexity Finance (Yahoo Finance indices)",
       "source_url": "https://finance.yahoo.com/quote/%5ETYX/"
@@ -128,62 +125,62 @@
   },
   "oil": {
     "wti": {
-      "price_usd": 83.06,
-      "change": -0.01,
-      "change_pct": -0.01,
-      "day_low": 82.85,
-      "day_high": 84.85,
-      "as_of": "2026-12-07",
+      "price_usd": 82.41,
+      "change": 0.4,
+      "change_pct": 0.49,
+      "day_low": 81.21,
+      "day_high": 82.65,
+      "as_of": "2026-12-10",
       "ticker": "CLUSD",
       "source": "Perplexity Finance market data",
       "source_url": "https://finance.yahoo.com/quote/CLUSD/"
     },
     "brent": {
-      "price_usd": 91.72,
-      "change": 0.09,
-      "change_pct": 0.1,
-      "day_low": 91.22,
-      "day_high": 93.5,
-      "as_of": "2026-12-07",
+      "price_usd": 90.14,
+      "change": 0.44,
+      "change_pct": 0.49,
+      "day_low": 88.96,
+      "day_high": 90.49,
+      "as_of": "2026-12-10",
       "ticker": "BZUSD",
       "source": "Perplexity Finance market data",
       "source_url": "https://finance.yahoo.com/quote/BZUSD/"
     },
-    "context": "Crude is roughly flat early Monday (WTI $83.06, Brent $91.72), down about 3% from last Thursday and about 20% below late October's peak.",
+    "context": "Crude is up about 0.5% early Thursday (WTI $82.41, Brent $90.14) but remains near its lowest since mid-autumn, about 21% below late October's peak.",
     "source": "Perplexity Finance market data",
     "source_url": "https://finance.yahoo.com/"
   },
   "fomc_meetings": {
     "next_meeting": {
-      "date_range": "2026-12-08 to 2026-12-09",
-      "decision_date": "2026-12-09",
+      "date_range": "2027-01-26 to 2027-01-27",
+      "decision_date": "2027-01-27",
       "market_implied_odds": [
         {
-          "as_of": "2026-12-02",
-          "hold_pct": 0.0,
-          "hike_pct": 100.0,
-          "hike_25bp_pct": 91.5,
-          "hike_50bp_plus_pct": 8.5,
+          "as_of": "2026-12-08",
+          "hold_pct": 29.5,
+          "hike_pct": 70.5,
+          "hike_25bp_pct": 67.0,
+          "hike_50bp_plus_pct": 3.5,
           "cut_pct": 0.0,
-          "source": "CME FedWatch via CNBC",
-          "source_url": "https://www.cnbc.com/2026/12/02/treasury-yields-bonds-fed.html",
-          "note": "91.5% for 25bp, 8.5% for 50bp ahead of the November jobs report"
+          "source": "CME FedWatch via Kiplinger",
+          "source_url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary",
+          "note": "January odds the day before the December decision: 67% for 4.25-4.50%, 3.5% for 4.50-4.75%"
         },
         {
-          "as_of": "2026-12-04",
-          "hold_pct": 0.0,
-          "hike_pct": 100.0,
-          "hike_25bp_pct": 95.6,
-          "hike_50bp_plus_pct": 4.4,
+          "as_of": "2026-12-09",
+          "hold_pct": 26.5,
+          "hike_pct": 73.5,
+          "hike_25bp_pct": 73.5,
+          "hike_50bp_plus_pct": 0.0,
           "cut_pct": 0.0,
-          "source": "CME FedWatch via Seoul Economic Daily",
-          "source_url": "https://en.sedaily.com/world/2026/12/07/fed-seen-raising-rates-again-with-three-hikes-possible-by",
-          "note": "95.6% for 25bp, 4.4% for 50bp after the weak November jobs report (-6,000 payrolls)"
+          "source": "CME FedWatch via Ticker Den",
+          "source_url": "https://tickerden.com/stories/rate-futures-price-january-hike-two-year-yield-48-after-fed-2026-12-09/",
+          "note": "After the December 9 hike and new dot plot: 73.5% for a 25bp January hike to 4.25-4.50%, 26.5% hold"
         }
       ],
-      "consensus_note": "A December 9 hike is fully priced. After the November jobs report showed payrolls falling by 6,000 and unemployment slipping to 4.0%, CME FedWatch put a 25bp hike to 4.00%-4.25% at 95.6% and a 50bp hike at 4.4%, down from 8.5% on December 2. Futures now price about two more hikes in 2027 instead of three. The meeting runs December 8-9; the decision, new projections, and Chair Warsh's press conference come Wednesday.",
-      "economist_forecast": "J.P. Morgan expects a quarter-point hike in December but not a longer hiking cycle; a Reuters poll taken October 16-20 found all 100 economists expect a December hike.",
-      "economist_forecast_source_url": "https://www.jpmorgan.com/insights/global-research/economy/fed-rate-cuts",
+      "consensus_note": "The Fed raised rates a quarter point to 4.00%-4.25% on December 9 in a 12-0 vote, its second hike of 2026. The new median dot shows two more hikes in 2027 (nine officials) with eight penciling in three. After the decision, CME FedWatch put a 25bp January hike to 4.25%-4.50% at about 73.5%, up from 67% the day before, with a 26.5% chance of a hold. November CPI (December 10) is the next key test.",
+      "economist_forecast": "Bank forecasts are split: BofA, Deutsche Bank and J.P. Morgan expect hikes in January and March (to 4.50%-4.75%); Barclays and UBS see one more hike in January; Morgan Stanley and Nomura see one in March; Citigroup and Goldman Sachs expect cuts in the second half of 2027.",
+      "economist_forecast_source_url": "https://sg.finance.yahoo.com/news/u-stocks-outlook-fed-rate-152903684.html",
       "odds_sources": [
         {
           "source": "Reuters / CME FedWatch",
@@ -332,34 +329,62 @@
         {
           "source": "CME FedWatch via Seoul Economic Daily",
           "source_url": "https://en.sedaily.com/world/2026/12/07/fed-seen-raising-rates-again-with-three-hikes-possible-by"
+        },
+        {
+          "source": "CME FedWatch via Kiplinger",
+          "source_url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+        },
+        {
+          "source": "CME FedWatch via Ticker Den",
+          "source_url": "https://tickerden.com/stories/rate-futures-price-january-hike-two-year-yield-48-after-fed-2026-12-09/"
         }
       ],
       "year_end_odds": {
-        "at_least_one_hike_pct": 90.0,
-        "at_least_one_cut_pct": 0.0,
-        "as_of": "2026-10-01",
-        "note": "CNBC reported CME FedWatch pricing of a 90% probability of a December rate hike following the August PCE release; a cut by year-end was not priced in.",
-        "source": "CME FedWatch via CNBC",
-        "source_url": "https://www.cnbc.com/2026/09/30/gold-on-track-for-monthly-decline-as-investors-await-us-inflation-data.html"
+        "at_least_one_hike_pct": null,
+        "at_least_one_cut_pct": null,
+        "as_of": "2026-12-09",
+        "note": "Now tracking end-2027. No direct 'at least one hike' probability was published; after the decision, futures priced about 53bp of hikes through the November 2027 meeting (a little over two quarter-point moves), close to the Fed's median dot of 4.625%.",
+        "source": "CME FedWatch via TheStreet",
+        "source_url": "https://pro.thestreet.com/stock-market-today/2026-12-09"
       }
     },
     "upcoming_calendar": [
       {
-        "date_range": "2026-12-08 to 2026-12-09",
+        "date_range": "2027-01-26 to 2027-01-27",
+        "status": "upcoming"
+      },
+      {
+        "date_range": "2027-03-16 to 2027-03-17",
         "status": "upcoming"
       }
     ],
     "calendar_source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
     "year_end_odds": {
-      "at_least_one_hike_pct": 100.0,
-      "at_least_one_cut_pct": 0.5,
-      "as_of": "2026-12-04",
-      "note": "December is the final 2026 meeting; after the December 4 jobs report CME FedWatch priced no hold: 95.6% for a 25bp hike and 4.4% for 50bp.",
-      "source": "CME FedWatch via Seoul Economic Daily",
-      "source_url": "https://en.sedaily.com/world/2026/12/07/fed-seen-raising-rates-again-with-three-hikes-possible-by"
+      "at_least_one_hike_pct": null,
+      "at_least_one_cut_pct": null,
+      "as_of": "2026-12-09",
+      "note": "Now tracking end-2027. No direct 'at least one hike' probability was published; after the decision, futures priced about 53bp of hikes through the November 2027 meeting (a little over two quarter-point moves), close to the Fed's median dot of 4.625%.",
+      "source": "CME FedWatch via TheStreet",
+      "source_url": "https://pro.thestreet.com/stock-market-today/2026-12-09"
     }
   },
   "fed_news": [
+    {
+      "date": "2026-12-09",
+      "headline": "Fed raises rates a quarter point to 4.00%-4.25% in unanimous vote",
+      "summary": "The FOMC's 12-0 decision was its second hike of 2026. New projections put the median fed funds rate at 4.6% at the end of 2027, implying two more hikes, with eight of 18 officials seeing three.",
+      "source": "Federal Reserve; Reuters via Yahoo Finance",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "source_url": "https://www.yahoo.com/finance/economy/policy/article/fed-raises-interest-rates-by-quarter-percentage-point-projects-at-least-two-more-hikes-next-year-190824162.html"
+    },
+    {
+      "date": "2026-12-09",
+      "headline": "Warsh signals changes to the dot plot and Fed communications in 2027",
+      "summary": "At his press conference, Chair Warsh said he expects changes in communications next year and will report the dot plot 'until we've determined a different practice.' Treasury yields fell during his remarks.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/return-black-box-feds-next-dot-plot-could-be-its-last-2026-12-09/",
+      "source_url": "https://www.reuters.com/business/return-black-box-feds-next-dot-plot-could-be-its-last-2026-12-09/"
+    },
     {
       "date": "2026-12-04",
       "headline": "November payrolls fall 6,000; unemployment dips to 4.0%",
