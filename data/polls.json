@@ -1,6 +1,6 @@
 {
   "note": "Static snapshot of published Reuters economist poll results and market-implied odds context. Refreshed periodically by the maintainer (not live-fetched at runtime) because no free real-time API exists for Reuters/FactSet consensus data. Each entry cites its source article.",
-  "last_curated": "2026-12-10",
+  "last_curated": "2026-12-14",
   "snapshots": [
     {
       "poll_date": "2026-03-26",
@@ -529,6 +529,20 @@
         "https://tickerden.com/stories/rate-futures-price-january-hike-two-year-yield-48-after-fed-2026-12-09/",
         "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary",
         "https://www.investmentnews.com/equities/fed-delivers-rate-hike-as-advisors-face-prospect-of-another-in-2027/269398"
+      ]
+    },
+    {
+      "as_of": "2026-12-10",
+      "meeting": "2027-01-27",
+      "hike_odds_pct": 80.4,
+      "hold_odds_pct": 19.6,
+      "hike_25bp_pct": 80.4,
+      "hike_50bp_pct": 0.0,
+      "year_end_at_least_one_hike_pct": null,
+      "source": "CME FedWatch via Barron's",
+      "url": "https://www.barrons.com/livecoverage/stock-market-news-today-121026/card/cpi-reinforces-january-rate-hike-odds-jckpXl2NZWHoaQouYcmV",
+      "urls": [
+        "https://www.barrons.com/livecoverage/stock-market-news-today-121026/card/cpi-reinforces-january-rate-hike-odds-jckpXl2NZWHoaQouYcmV"
       ]
     }
   ],

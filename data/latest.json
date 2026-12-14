@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-12-10T12:02:21Z",
+  "as_of": "2026-12-14T12:01:46Z",
   "generated_by": "fed-monitor daily refresh",
   "fed_funds": {
     "target_range_low": 4.0,
     "target_range_high": 4.25,
-    "effective_rate": 3.89,
-    "effective_rate_date": "2026-12-08",
+    "effective_rate": 4.14,
+    "effective_rate_date": "2026-12-10",
     "last_decision_date": "2026-12-09",
     "last_decision": "Raise",
     "vote": "12-0",
@@ -24,10 +24,10 @@
     {
       "label": "13-Week Bill",
       "maturity": "13W",
-      "yield_pct": 4.24,
-      "change": 0.0,
-      "change_pct": -0.09,
-      "as_of": "2026-12-09",
+      "yield_pct": 4.25,
+      "change": 0.01,
+      "change_pct": 0.12,
+      "as_of": "2026-12-11",
       "ticker": "^IRX",
       "source": "Perplexity Finance (Yahoo Finance indices)",
       "source_url": "https://finance.yahoo.com/quote/%5EIRX/"
@@ -35,10 +35,10 @@
     {
       "label": "5-Year Note",
       "maturity": "5Y",
-      "yield_pct": 4.78,
-      "change": -0.07,
-      "change_pct": -1.44,
-      "as_of": "2026-12-09",
+      "yield_pct": 4.73,
+      "change": -0.04,
+      "change_pct": -0.86,
+      "as_of": "2026-12-11",
       "ticker": "^FVX",
       "source": "Perplexity Finance (Yahoo Finance indices)",
       "source_url": "https://finance.yahoo.com/quote/%5EFVX/"
@@ -46,10 +46,10 @@
     {
       "label": "10-Year Note",
       "maturity": "10Y",
-      "yield_pct": 4.94,
-      "change": -0.07,
-      "change_pct": -1.34,
-      "as_of": "2026-12-09",
+      "yield_pct": 4.88,
+      "change": -0.05,
+      "change_pct": -0.93,
+      "as_of": "2026-12-11",
       "ticker": "^TNX",
       "source": "Perplexity Finance (Yahoo Finance indices)",
       "source_url": "https://finance.yahoo.com/quote/%5ETNX/"
@@ -57,10 +57,10 @@
     {
       "label": "30-Year Bond",
       "maturity": "30Y",
-      "yield_pct": 5.31,
-      "change": -0.05,
-      "change_pct": -1.02,
-      "as_of": "2026-12-09",
+      "yield_pct": 5.27,
+      "change": -0.04,
+      "change_pct": -0.68,
+      "as_of": "2026-12-11",
       "ticker": "^TYX",
       "source": "Perplexity Finance (Yahoo Finance indices)",
       "source_url": "https://finance.yahoo.com/quote/%5ETYX/"
@@ -69,25 +69,25 @@
   "treasury_source": "Perplexity Finance (Yahoo Finance indices)",
   "inflation": {
     "cpi_yoy": {
-      "value_pct": 4.0,
-      "prev_pct": 3.7,
-      "as_of": "2026-10-31",
+      "value_pct": 3.7,
+      "prev_pct": 4.0,
+      "as_of": "2026-11-30",
       "source": "U.S. Bureau of Labor Statistics",
-      "source_url": "https://www.axios.com/2026/11/10/cpi-october-inflation-fed",
-      "note": "Estimate: BLS published no October year-over-year rate (no October 2025 data due to the shutdown); midpoint method per Axios."
+      "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+      "note": "Previous value (October) is an estimate; BLS published no October year-over-year rate."
     },
     "core_cpi_yoy": {
-      "value_pct": 2.8,
-      "prev_pct": 2.6,
-      "as_of": "2026-10-31",
+      "value_pct": 2.9,
+      "prev_pct": 2.8,
+      "as_of": "2026-11-30",
       "source": "U.S. Bureau of Labor Statistics",
-      "source_url": "https://www.axios.com/2026/11/10/cpi-october-inflation-fed",
-      "note": "Estimate (midpoint method); BLS published no October year-over-year rate."
+      "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+      "note": "Previous value (October) is an estimate; BLS published no October year-over-year rate."
     },
     "cpi_mom": {
-      "value_pct": 0.4,
-      "prev_pct": 0.6,
-      "as_of": "2026-10-31",
+      "value_pct": -0.1,
+      "prev_pct": 0.4,
+      "as_of": "2026-11-30",
       "source": "U.S. Bureau of Labor Statistics",
       "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm"
     },
@@ -125,28 +125,28 @@
   },
   "oil": {
     "wti": {
-      "price_usd": 82.41,
-      "change": 0.4,
-      "change_pct": 0.49,
-      "day_low": 81.21,
-      "day_high": 82.65,
-      "as_of": "2026-12-10",
+      "price_usd": 77.41,
+      "change": 0.21,
+      "change_pct": 0.27,
+      "day_low": 76.78,
+      "day_high": 78.47,
+      "as_of": "2026-12-14",
       "ticker": "CLUSD",
       "source": "Perplexity Finance market data",
       "source_url": "https://finance.yahoo.com/quote/CLUSD/"
     },
     "brent": {
-      "price_usd": 90.14,
-      "change": 0.44,
-      "change_pct": 0.49,
-      "day_low": 88.96,
-      "day_high": 90.49,
-      "as_of": "2026-12-10",
+      "price_usd": 85.76,
+      "change": 0.99,
+      "change_pct": 1.17,
+      "day_low": 84.44,
+      "day_high": 86.17,
+      "as_of": "2026-12-14",
       "ticker": "BZUSD",
       "source": "Perplexity Finance market data",
       "source_url": "https://finance.yahoo.com/quote/BZUSD/"
     },
-    "context": "Crude is up about 0.5% early Thursday (WTI $82.41, Brent $90.14) but remains near its lowest since mid-autumn, about 21% below late October's peak.",
+    "context": "Crude is steady to higher early Monday (WTI $77.41, Brent $85.76) after a sharp drop last week as Middle Eastern supply recovered; WTI is about 26% below late October's $104 peak.",
     "source": "Perplexity Finance market data",
     "source_url": "https://finance.yahoo.com/"
   },
@@ -176,9 +176,20 @@
           "source": "CME FedWatch via Ticker Den",
           "source_url": "https://tickerden.com/stories/rate-futures-price-january-hike-two-year-yield-48-after-fed-2026-12-09/",
           "note": "After the December 9 hike and new dot plot: 73.5% for a 25bp January hike to 4.25-4.50%, 26.5% hold"
+        },
+        {
+          "as_of": "2026-12-10",
+          "hold_pct": 19.6,
+          "hike_pct": 80.4,
+          "hike_25bp_pct": 80.4,
+          "hike_50bp_plus_pct": 0.0,
+          "cut_pct": 0.0,
+          "source": "CME FedWatch via Barron's",
+          "source_url": "https://www.barrons.com/livecoverage/stock-market-news-today-121026/card/cpi-reinforces-january-rate-hike-odds-jckpXl2NZWHoaQouYcmV",
+          "note": "After November CPI: 80.4% for a 25bp January hike, up from 74.1% the day before; hold 19.6%"
         }
       ],
-      "consensus_note": "The Fed raised rates a quarter point to 4.00%-4.25% on December 9 in a 12-0 vote, its second hike of 2026. The new median dot shows two more hikes in 2027 (nine officials) with eight penciling in three. After the decision, CME FedWatch put a 25bp January hike to 4.25%-4.50% at about 73.5%, up from 67% the day before, with a 26.5% chance of a hold. November CPI (December 10) is the next key test.",
+      "consensus_note": "Markets lean toward a second straight quarter-point hike on January 27, to 4.25%-4.50%. After November CPI (3.7% headline, core up to 2.9%), CME FedWatch put January hike odds at 80.4%, up from 74.1% the day before, with a 19.6% chance of a hold. Post-meeting remarks were hawkish: Chicago Fed President Goolsbee said inflation may warrant more aggressive action, Governor Cook said more hikes are ahead, and Governor Waller called the new projections 'a very hawkish signal.'",
       "economist_forecast": "Bank forecasts are split: BofA, Deutsche Bank and J.P. Morgan expect hikes in January and March (to 4.50%-4.75%); Barclays and UBS see one more hike in January; Morgan Stanley and Nomura see one in March; Citigroup and Goldman Sachs expect cuts in the second half of 2027.",
       "economist_forecast_source_url": "https://sg.finance.yahoo.com/news/u-stocks-outlook-fed-rate-152903684.html",
       "odds_sources": [
@@ -337,6 +348,10 @@
         {
           "source": "CME FedWatch via Ticker Den",
           "source_url": "https://tickerden.com/stories/rate-futures-price-january-hike-two-year-yield-48-after-fed-2026-12-09/"
+        },
+        {
+          "source": "CME FedWatch via Barron's",
+          "source_url": "https://www.barrons.com/livecoverage/stock-market-news-today-121026/card/cpi-reinforces-january-rate-hike-odds-jckpXl2NZWHoaQouYcmV"
         }
       ],
       "year_end_odds": {
@@ -369,6 +384,22 @@
     }
   },
   "fed_news": [
+    {
+      "date": "2026-12-11",
+      "headline": "Goolsbee, Cook and Waller signal more hikes ahead",
+      "summary": "Chicago Fed President Goolsbee said recent inflation may warrant more aggressive action; Governor Cook said more hikes are needed; Governor Waller backed the quarter-point move because the projections sent 'a very hawkish signal.'",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/fed-policymakers-express-concerns-about-inflation-path-2026-12-11/",
+      "source_url": "https://www.reuters.com/business/fed-policymakers-express-concerns-about-inflation-path-2026-12-11/"
+    },
+    {
+      "date": "2026-12-10",
+      "headline": "November CPI: prices dip 0.1% on gasoline, but annual inflation holds at 3.7%",
+      "summary": "Gasoline fell 8.6% in the month, but core CPI rose 0.2% for a 2.9% annual rate, matching the year's high. January hike odds rose to about 80%.",
+      "source": "U.S. Bureau of Labor Statistics; Barron's",
+      "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+      "source_url": "https://www.barrons.com/livecoverage/stock-market-news-today-121026/card/cpi-reinforces-january-rate-hike-odds-jckpXl2NZWHoaQouYcmV"
+    },
     {
       "date": "2026-12-09",
       "headline": "Fed raises rates a quarter point to 4.00%-4.25% in unanimous vote",
