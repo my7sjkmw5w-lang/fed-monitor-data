@@ -1,6 +1,6 @@
 {
   "note": "Static snapshot of published Reuters economist poll results and market-implied odds context. Refreshed periodically by the maintainer (not live-fetched at runtime) because no free real-time API exists for Reuters/FactSet consensus data. Each entry cites its source article.",
-  "last_curated": "2026-12-14",
+  "last_curated": "2026-12-17",
   "snapshots": [
     {
       "poll_date": "2026-03-26",
@@ -543,6 +543,20 @@
       "url": "https://www.barrons.com/livecoverage/stock-market-news-today-121026/card/cpi-reinforces-january-rate-hike-odds-jckpXl2NZWHoaQouYcmV",
       "urls": [
         "https://www.barrons.com/livecoverage/stock-market-news-today-121026/card/cpi-reinforces-january-rate-hike-odds-jckpXl2NZWHoaQouYcmV"
+      ]
+    },
+    {
+      "as_of": "2026-12-16",
+      "meeting": "2027-01-27",
+      "hike_odds_pct": 80.0,
+      "hold_odds_pct": 20.0,
+      "hike_25bp_pct": 80.0,
+      "hike_50bp_pct": 0.0,
+      "year_end_at_least_one_hike_pct": null,
+      "source": "LSEG via Dow Jones/Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202612161237/us-treasury-yields-little-changed-as-inflation-risks-tech-concerns-prevail",
+      "urls": [
+        "https://www.morningstar.com/news/dow-jones/202612161237/us-treasury-yields-little-changed-as-inflation-risks-tech-concerns-prevail"
       ]
     }
   ],

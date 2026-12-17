@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-12-14T12:01:46Z",
+  "as_of": "2026-12-17T12:02:11Z",
   "generated_by": "fed-monitor daily refresh",
   "fed_funds": {
     "target_range_low": 4.0,
     "target_range_high": 4.25,
     "effective_rate": 4.14,
-    "effective_rate_date": "2026-12-10",
+    "effective_rate_date": "2026-12-14",
     "last_decision_date": "2026-12-09",
     "last_decision": "Raise",
     "vote": "12-0",
@@ -24,10 +24,10 @@
     {
       "label": "13-Week Bill",
       "maturity": "13W",
-      "yield_pct": 4.25,
-      "change": 0.01,
-      "change_pct": 0.12,
-      "as_of": "2026-12-11",
+      "yield_pct": 4.28,
+      "change": 0.0,
+      "change_pct": 0.07,
+      "as_of": "2026-12-16",
       "ticker": "^IRX",
       "source": "Perplexity Finance (Yahoo Finance indices)",
       "source_url": "https://finance.yahoo.com/quote/%5EIRX/"
@@ -36,9 +36,9 @@
       "label": "5-Year Note",
       "maturity": "5Y",
       "yield_pct": 4.73,
-      "change": -0.04,
-      "change_pct": -0.86,
-      "as_of": "2026-12-11",
+      "change": 0.05,
+      "change_pct": 1.11,
+      "as_of": "2026-12-16",
       "ticker": "^FVX",
       "source": "Perplexity Finance (Yahoo Finance indices)",
       "source_url": "https://finance.yahoo.com/quote/%5EFVX/"
@@ -46,10 +46,10 @@
     {
       "label": "10-Year Note",
       "maturity": "10Y",
-      "yield_pct": 4.88,
-      "change": -0.05,
-      "change_pct": -0.93,
-      "as_of": "2026-12-11",
+      "yield_pct": 4.9,
+      "change": 0.06,
+      "change_pct": 1.18,
+      "as_of": "2026-12-16",
       "ticker": "^TNX",
       "source": "Perplexity Finance (Yahoo Finance indices)",
       "source_url": "https://finance.yahoo.com/quote/%5ETNX/"
@@ -57,10 +57,10 @@
     {
       "label": "30-Year Bond",
       "maturity": "30Y",
-      "yield_pct": 5.27,
-      "change": -0.04,
-      "change_pct": -0.68,
-      "as_of": "2026-12-11",
+      "yield_pct": 5.3,
+      "change": 0.06,
+      "change_pct": 1.07,
+      "as_of": "2026-12-16",
       "ticker": "^TYX",
       "source": "Perplexity Finance (Yahoo Finance indices)",
       "source_url": "https://finance.yahoo.com/quote/%5ETYX/"
@@ -125,28 +125,28 @@
   },
   "oil": {
     "wti": {
-      "price_usd": 77.41,
-      "change": 0.21,
-      "change_pct": 0.27,
-      "day_low": 76.78,
-      "day_high": 78.47,
-      "as_of": "2026-12-14",
+      "price_usd": 80.08,
+      "change": 1.74,
+      "change_pct": 2.22,
+      "day_low": 78.22,
+      "day_high": 80.12,
+      "as_of": "2026-12-17",
       "ticker": "CLUSD",
       "source": "Perplexity Finance market data",
       "source_url": "https://finance.yahoo.com/quote/CLUSD/"
     },
     "brent": {
-      "price_usd": 85.76,
-      "change": 0.99,
-      "change_pct": 1.17,
-      "day_low": 84.44,
-      "day_high": 86.17,
-      "as_of": "2026-12-14",
+      "price_usd": 88.42,
+      "change": 2.24,
+      "change_pct": 2.6,
+      "day_low": 86.39,
+      "day_high": 88.45,
+      "as_of": "2026-12-17",
       "ticker": "BZUSD",
       "source": "Perplexity Finance market data",
       "source_url": "https://finance.yahoo.com/quote/BZUSD/"
     },
-    "context": "Crude is steady to higher early Monday (WTI $77.41, Brent $85.76) after a sharp drop last week as Middle Eastern supply recovered; WTI is about 26% below late October's $104 peak.",
+    "context": "Crude is up more than 2% early Thursday (WTI $80.08, Brent $88.42), rebounding from last week's slide; WTI remains about 23% below late October's $104 peak.",
     "source": "Perplexity Finance market data",
     "source_url": "https://finance.yahoo.com/"
   },
@@ -155,28 +155,6 @@
       "date_range": "2027-01-26 to 2027-01-27",
       "decision_date": "2027-01-27",
       "market_implied_odds": [
-        {
-          "as_of": "2026-12-08",
-          "hold_pct": 29.5,
-          "hike_pct": 70.5,
-          "hike_25bp_pct": 67.0,
-          "hike_50bp_plus_pct": 3.5,
-          "cut_pct": 0.0,
-          "source": "CME FedWatch via Kiplinger",
-          "source_url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary",
-          "note": "January odds the day before the December decision: 67% for 4.25-4.50%, 3.5% for 4.50-4.75%"
-        },
-        {
-          "as_of": "2026-12-09",
-          "hold_pct": 26.5,
-          "hike_pct": 73.5,
-          "hike_25bp_pct": 73.5,
-          "hike_50bp_plus_pct": 0.0,
-          "cut_pct": 0.0,
-          "source": "CME FedWatch via Ticker Den",
-          "source_url": "https://tickerden.com/stories/rate-futures-price-january-hike-two-year-yield-48-after-fed-2026-12-09/",
-          "note": "After the December 9 hike and new dot plot: 73.5% for a 25bp January hike to 4.25-4.50%, 26.5% hold"
-        },
         {
           "as_of": "2026-12-10",
           "hold_pct": 19.6,
@@ -187,11 +165,22 @@
           "source": "CME FedWatch via Barron's",
           "source_url": "https://www.barrons.com/livecoverage/stock-market-news-today-121026/card/cpi-reinforces-january-rate-hike-odds-jckpXl2NZWHoaQouYcmV",
           "note": "After November CPI: 80.4% for a 25bp January hike, up from 74.1% the day before; hold 19.6%"
+        },
+        {
+          "as_of": "2026-12-16",
+          "hold_pct": 20.0,
+          "hike_pct": 80.0,
+          "hike_25bp_pct": 80.0,
+          "hike_50bp_plus_pct": 0.0,
+          "cut_pct": 0.0,
+          "source": "LSEG via Dow Jones/Morningstar",
+          "source_url": "https://www.morningstar.com/news/dow-jones/202612161237/us-treasury-yields-little-changed-as-inflation-risks-tech-concerns-prevail",
+          "note": "Money markets price about an 80% chance of a January hike (LSEG); hold implied as remainder"
         }
       ],
-      "consensus_note": "Markets lean toward a second straight quarter-point hike on January 27, to 4.25%-4.50%. After November CPI (3.7% headline, core up to 2.9%), CME FedWatch put January hike odds at 80.4%, up from 74.1% the day before, with a 19.6% chance of a hold. Post-meeting remarks were hawkish: Chicago Fed President Goolsbee said inflation may warrant more aggressive action, Governor Cook said more hikes are ahead, and Governor Waller called the new projections 'a very hawkish signal.'",
-      "economist_forecast": "Bank forecasts are split: BofA, Deutsche Bank and J.P. Morgan expect hikes in January and March (to 4.50%-4.75%); Barclays and UBS see one more hike in January; Morgan Stanley and Nomura see one in March; Citigroup and Goldman Sachs expect cuts in the second half of 2027.",
-      "economist_forecast_source_url": "https://sg.finance.yahoo.com/news/u-stocks-outlook-fed-rate-152903684.html",
+      "consensus_note": "Markets price about an 80% chance of a second straight quarter-point hike on January 27, to 4.25%-4.50% (LSEG, December 16; CME FedWatch was 80.4% after November CPI). New York Fed President Williams said further tightening will likely be appropriate next year, and Goldman Sachs now expects back-to-back hikes ending in January rather than March. December CPI (mid-January) is the next big test.",
+      "economist_forecast": "Goldman Sachs now expects a final hike in January (previously March). BofA, Deutsche Bank and J.P. Morgan expect hikes in January and March (to 4.50%-4.75%); Barclays and UBS see one more in January; Morgan Stanley and Nomura see one in March; Citigroup expects cuts in the second half of 2027.",
+      "economist_forecast_source_url": "https://www.morningstar.com/news/dow-jones/202612161237/us-treasury-yields-little-changed-as-inflation-risks-tech-concerns-prevail",
       "odds_sources": [
         {
           "source": "Reuters / CME FedWatch",
@@ -352,6 +341,10 @@
         {
           "source": "CME FedWatch via Barron's",
           "source_url": "https://www.barrons.com/livecoverage/stock-market-news-today-121026/card/cpi-reinforces-january-rate-hike-odds-jckpXl2NZWHoaQouYcmV"
+        },
+        {
+          "source": "LSEG via Dow Jones/Morningstar",
+          "source_url": "https://www.morningstar.com/news/dow-jones/202612161237/us-treasury-yields-little-changed-as-inflation-risks-tech-concerns-prevail"
         }
       ],
       "year_end_odds": {
@@ -384,6 +377,14 @@
     }
   },
   "fed_news": [
+    {
+      "date": "2026-12-15",
+      "headline": "Williams: further tightening likely appropriate next year",
+      "summary": "New York Fed President John Williams said underlying inflation is not yet moving in the right direction and the economy is, if anything, strengthening. Goldman Sachs moved its final-hike forecast up to January.",
+      "source": "Dow Jones via Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202612161237/us-treasury-yields-little-changed-as-inflation-risks-tech-concerns-prevail",
+      "source_url": "https://www.morningstar.com/news/dow-jones/202612161237/us-treasury-yields-little-changed-as-inflation-risks-tech-concerns-prevail"
+    },
     {
       "date": "2026-12-11",
       "headline": "Goolsbee, Cook and Waller signal more hikes ahead",
