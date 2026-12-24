@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-12-21T12:01:54Z",
+  "as_of": "2026-12-24T12:02:11Z",
   "generated_by": "fed-monitor daily refresh",
   "fed_funds": {
     "target_range_low": 4.0,
     "target_range_high": 4.25,
     "effective_rate": 4.14,
-    "effective_rate_date": "2026-12-17",
+    "effective_rate_date": "2026-12-22",
     "last_decision_date": "2026-12-09",
     "last_decision": "Raise",
     "vote": "12-0",
@@ -24,10 +24,10 @@
     {
       "label": "13-Week Bill",
       "maturity": "13W",
-      "yield_pct": 4.29,
+      "yield_pct": 4.33,
       "change": 0.01,
-      "change_pct": 0.23,
-      "as_of": "2026-12-18",
+      "change_pct": 0.12,
+      "as_of": "2026-12-23",
       "ticker": "^IRX",
       "source": "Perplexity Finance (Yahoo Finance indices)",
       "source_url": "https://finance.yahoo.com/quote/%5EIRX/"
@@ -35,10 +35,10 @@
     {
       "label": "5-Year Note",
       "maturity": "5Y",
-      "yield_pct": 4.82,
-      "change": 0.01,
-      "change_pct": 0.27,
-      "as_of": "2026-12-18",
+      "yield_pct": 4.87,
+      "change": 0.02,
+      "change_pct": 0.33,
+      "as_of": "2026-12-23",
       "ticker": "^FVX",
       "source": "Perplexity Finance (Yahoo Finance indices)",
       "source_url": "https://finance.yahoo.com/quote/%5EFVX/"
@@ -46,10 +46,10 @@
     {
       "label": "10-Year Note",
       "maturity": "10Y",
-      "yield_pct": 4.98,
-      "change": 0.01,
-      "change_pct": 0.18,
-      "as_of": "2026-12-18",
+      "yield_pct": 5.03,
+      "change": 0.02,
+      "change_pct": 0.34,
+      "as_of": "2026-12-23",
       "ticker": "^TNX",
       "source": "Perplexity Finance (Yahoo Finance indices)",
       "source_url": "https://finance.yahoo.com/quote/%5ETNX/"
@@ -57,10 +57,10 @@
     {
       "label": "30-Year Bond",
       "maturity": "30Y",
-      "yield_pct": 5.37,
-      "change": 0.01,
-      "change_pct": 0.17,
-      "as_of": "2026-12-18",
+      "yield_pct": 5.43,
+      "change": 0.02,
+      "change_pct": 0.3,
+      "as_of": "2026-12-23",
       "ticker": "^TYX",
       "source": "Perplexity Finance (Yahoo Finance indices)",
       "source_url": "https://finance.yahoo.com/quote/%5ETYX/"
@@ -93,24 +93,26 @@
     },
     "pce_yoy": {
       "value_pct": 3.8,
-      "prev_pct": 3.7,
-      "as_of": "2026-10-31",
+      "prev_pct": 3.9,
+      "as_of": "2026-11-30",
       "source": "U.S. Bureau of Economic Analysis",
-      "source_url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
+      "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "note": "October revised to 3.9% from 3.8%."
     },
     "core_pce_yoy": {
-      "value_pct": 3.3,
-      "prev_pct": 3.1,
-      "as_of": "2026-10-31",
+      "value_pct": 3.4,
+      "prev_pct": 3.3,
+      "as_of": "2026-11-30",
       "source": "U.S. Bureau of Economic Analysis",
-      "source_url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
+      "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "note": "Highest core PCE rate since November 2023."
     },
     "pce_mom": {
-      "value_pct": 0.3,
-      "prev_pct": 0.5,
-      "as_of": "2026-10-31",
+      "value_pct": 0.1,
+      "prev_pct": 0.3,
+      "as_of": "2026-11-30",
       "source": "U.S. Bureau of Economic Analysis",
-      "source_url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
+      "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
     },
     "fed_target_pct": 2.0,
     "unemployment_rate": {
@@ -125,28 +127,28 @@
   },
   "oil": {
     "wti": {
-      "price_usd": 80.99,
-      "change": 0.3,
-      "change_pct": 0.37,
-      "day_low": 80.19,
-      "day_high": 81.47,
-      "as_of": "2026-12-21",
+      "price_usd": 81.18,
+      "change": -0.11,
+      "change_pct": -0.14,
+      "day_low": 80.52,
+      "day_high": 81.43,
+      "as_of": "2026-12-24",
       "ticker": "CLUSD",
       "source": "Perplexity Finance market data",
       "source_url": "https://finance.yahoo.com/quote/CLUSD/"
     },
     "brent": {
-      "price_usd": 88.0,
-      "change": -2.02,
-      "change_pct": -2.24,
-      "day_low": 87.23,
-      "day_high": 88.49,
-      "as_of": "2026-12-21",
+      "price_usd": 88.41,
+      "change": -0.04,
+      "change_pct": -0.05,
+      "day_low": 87.41,
+      "day_high": 88.51,
+      "as_of": "2026-12-24",
       "ticker": "BZUSD",
       "source": "Perplexity Finance market data",
       "source_url": "https://finance.yahoo.com/quote/BZUSD/"
     },
-    "context": "Mixed early Monday: WTI edged up to $80.99 while Brent fell about 2% to $88.00. WTI has recovered from mid-December's $77 low but is still about 22% below late October's $104 peak.",
+    "context": "Little changed in quiet Christmas Eve trading: WTI is at $81.18 and Brent at $88.41. WTI is up from mid-December's $77 low but still about 22% below late October's $104 peak.",
     "source": "Perplexity Finance market data",
     "source_url": "https://finance.yahoo.com/"
   },
@@ -155,17 +157,6 @@
       "date_range": "2027-01-26 to 2027-01-27",
       "decision_date": "2027-01-27",
       "market_implied_odds": [
-        {
-          "as_of": "2026-12-16",
-          "hold_pct": 20.0,
-          "hike_pct": 80.0,
-          "hike_25bp_pct": 80.0,
-          "hike_50bp_plus_pct": 0.0,
-          "cut_pct": 0.0,
-          "source": "LSEG via Dow Jones/Morningstar",
-          "source_url": "https://www.morningstar.com/news/dow-jones/202612161237/us-treasury-yields-little-changed-as-inflation-risks-tech-concerns-prevail",
-          "note": "Money markets price about an 80% chance of a January hike (LSEG); hold implied as remainder"
-        },
         {
           "as_of": "2026-12-17",
           "hold_pct": 15.0,
@@ -187,9 +178,31 @@
           "source": "CME FedWatch via Sembr",
           "source_url": "https://sembr.live/en/digests/fed-macro-20261218/",
           "note": "87.3% January hike, 12.7% hold; 62.8% odds of a cumulative 50bp by March"
+        },
+        {
+          "as_of": "2026-12-22",
+          "hold_pct": 17.3,
+          "hike_pct": 82.7,
+          "hike_25bp_pct": 82.7,
+          "hike_50bp_plus_pct": 0.0,
+          "cut_pct": 0.0,
+          "source": "CME FedWatch via Reuters/USA Today",
+          "source_url": "https://www.usatoday.com/story/business/2026/12/23/monthly-us-inflation-november/93359723007/",
+          "note": "82.7% January hike before the November PCE report"
+        },
+        {
+          "as_of": "2026-12-23",
+          "hold_pct": 15.0,
+          "hike_pct": 85.0,
+          "hike_25bp_pct": 85.0,
+          "hike_50bp_plus_pct": 0.0,
+          "cut_pct": 0.0,
+          "source": "CME FedWatch via Reuters",
+          "source_url": "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/",
+          "note": "85% for a 25bp January hike to 4.25-4.50% after core PCE rose to 3.4%"
         }
       ],
-      "consensus_note": "A second straight quarter-point hike on January 27, to 4.25%-4.50%, is increasingly priced: CME FedWatch rose to 87.3% on December 18 (12.7% hold), up from about 80% earlier in the week, with 62.8% odds of a cumulative 50bp by March. Cleveland Fed President Hammack said rates may need to rise 'a few more times in 2027,' and Goolsbee repeated concerns about demand running hot. December CPI (mid-January) is the next big test.",
+      "consensus_note": "A second straight quarter-point hike on January 27, to 4.25%-4.50%, remains the base case. CME FedWatch put the odds at 85% on December 23, up from 82.7% before November PCE showed core inflation at 3.4%, a three-year high. Q3 GDP was confirmed at a 4.3% pace, and futures also give better-than-even odds of another hike in March. Next tests: the December jobs report (Jan 8) and December CPI (mid-January).",
       "economist_forecast": "Goldman Sachs now expects a final hike in January (previously March). BofA, Deutsche Bank and J.P. Morgan expect hikes in January and March (to 4.50%-4.75%); Barclays and UBS see one more in January; Morgan Stanley and Nomura see one in March; Citigroup expects cuts in the second half of 2027.",
       "economist_forecast_source_url": "https://www.morningstar.com/news/dow-jones/202612161237/us-treasury-yields-little-changed-as-inflation-risks-tech-concerns-prevail",
       "odds_sources": [
@@ -364,6 +377,14 @@
         {
           "source": "CME FedWatch via Sembr",
           "source_url": "https://sembr.live/en/digests/fed-macro-20261218/"
+        },
+        {
+          "source": "CME FedWatch via Reuters/USA Today",
+          "source_url": "https://www.usatoday.com/story/business/2026/12/23/monthly-us-inflation-november/93359723007/"
+        },
+        {
+          "source": "CME FedWatch via Reuters",
+          "source_url": "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/"
         }
       ],
       "year_end_odds": {
@@ -396,6 +417,22 @@
     }
   },
   "fed_news": [
+    {
+      "date": "2026-12-23",
+      "headline": "Core PCE inflation rises to 3.4%, a three-year high, keeping a January hike in view",
+      "summary": "November headline PCE eased to 3.8% (October revised to 3.9%), but core rose to 3.4%. CME FedWatch odds of a January hike rose to 85% from 82.7%.",
+      "source": "Reuters; U.S. Bureau of Economic Analysis",
+      "url": "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/",
+      "source_url": "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/"
+    },
+    {
+      "date": "2026-12-23",
+      "headline": "Third-quarter GDP growth confirmed at 4.3%, fastest in three years",
+      "summary": "BEA's third estimate left Q3 growth unrevised at 4.3%; consumer spending was revised down to 3.9% while GDI was revised up to 4.6%.",
+      "source": "Reuters; U.S. Bureau of Economic Analysis",
+      "url": "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/",
+      "source_url": "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/"
+    },
     {
       "date": "2026-12-18",
       "headline": "January hike odds firm to 87% as Hammack and Goolsbee press the hawkish case",

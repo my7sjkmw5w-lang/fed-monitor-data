@@ -1,6 +1,6 @@
 {
   "note": "Static snapshot of published Reuters economist poll results and market-implied odds context. Refreshed periodically by the maintainer (not live-fetched at runtime) because no free real-time API exists for Reuters/FactSet consensus data. Each entry cites its source article.",
-  "last_curated": "2026-12-21",
+  "last_curated": "2026-12-24",
   "snapshots": [
     {
       "poll_date": "2026-03-26",
@@ -572,6 +572,21 @@
       "urls": [
         "https://sembr.live/en/digests/fed-macro-20261218/",
         "https://www.homeserviceslending.com/blog-article/market-update-december-18-2026"
+      ]
+    },
+    {
+      "as_of": "2026-12-23",
+      "meeting": "2027-01-27",
+      "hike_odds_pct": 85.0,
+      "hold_odds_pct": 15.0,
+      "hike_25bp_pct": 85.0,
+      "hike_50bp_pct": 0.0,
+      "year_end_at_least_one_hike_pct": null,
+      "source": "CME FedWatch via Reuters",
+      "url": "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/",
+      "urls": [
+        "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/",
+        "https://www.usatoday.com/story/business/2026/12/23/monthly-us-inflation-november/93359723007/"
       ]
     }
   ],

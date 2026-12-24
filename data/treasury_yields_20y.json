@@ -4,7 +4,7 @@
   "source": "Perplexity Finance (Yahoo Finance indices)",
   "source_url": "https://finance.yahoo.com/quote/%5ETNX/",
   "fetched_via": "finance_ohlcv_histories",
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-24",
   "data": [
     {
       "date": "2006-10-31",
@@ -1701,11 +1701,11 @@
       "bond_30y": 5.33
     },
     {
-      "date": "2026-12-18",
-      "bill_13w": 4.29,
-      "note_5y": 4.82,
-      "note_10y": 4.98,
-      "bond_30y": 5.37
+      "date": "2026-12-23",
+      "bill_13w": 4.33,
+      "note_5y": 4.87,
+      "note_10y": 5.03,
+      "bond_30y": 5.43
     }
   ]
 }
