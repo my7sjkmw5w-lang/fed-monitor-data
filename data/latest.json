@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-12-28T12:01:54Z",
+  "as_of": "2026-12-31T12:01:46Z",
   "generated_by": "fed-monitor daily refresh",
   "fed_funds": {
     "target_range_low": 4.0,
     "target_range_high": 4.25,
     "effective_rate": 4.14,
-    "effective_rate_date": "2026-12-23",
+    "effective_rate_date": "2026-12-28",
     "last_decision_date": "2026-12-09",
     "last_decision": "Raise",
     "vote": "12-0",
@@ -24,10 +24,10 @@
     {
       "label": "13-Week Bill",
       "maturity": "13W",
-      "yield_pct": 4.33,
-      "change": -0.01,
-      "change_pct": -0.12,
-      "as_of": "2026-12-24",
+      "yield_pct": 4.3,
+      "change": -0.02,
+      "change_pct": -0.51,
+      "as_of": "2026-12-30",
       "ticker": "^IRX",
       "source": "Perplexity Finance (Yahoo Finance indices)",
       "source_url": "https://finance.yahoo.com/quote/%5EIRX/"
@@ -35,10 +35,10 @@
     {
       "label": "5-Year Note",
       "maturity": "5Y",
-      "yield_pct": 4.86,
-      "change": -0.01,
-      "change_pct": -0.14,
-      "as_of": "2026-12-24",
+      "yield_pct": 4.87,
+      "change": -0.03,
+      "change_pct": -0.53,
+      "as_of": "2026-12-30",
       "ticker": "^FVX",
       "source": "Perplexity Finance (Yahoo Finance indices)",
       "source_url": "https://finance.yahoo.com/quote/%5EFVX/"
@@ -46,10 +46,10 @@
     {
       "label": "10-Year Note",
       "maturity": "10Y",
-      "yield_pct": 5.03,
-      "change": 0.0,
-      "change_pct": 0.0,
-      "as_of": "2026-12-24",
+      "yield_pct": 5.06,
+      "change": -0.01,
+      "change_pct": -0.16,
+      "as_of": "2026-12-30",
       "ticker": "^TNX",
       "source": "Perplexity Finance (Yahoo Finance indices)",
       "source_url": "https://finance.yahoo.com/quote/%5ETNX/"
@@ -57,10 +57,10 @@
     {
       "label": "30-Year Bond",
       "maturity": "30Y",
-      "yield_pct": 5.43,
+      "yield_pct": 5.47,
       "change": 0.01,
-      "change_pct": 0.11,
-      "as_of": "2026-12-24",
+      "change_pct": 0.2,
+      "as_of": "2026-12-30",
       "ticker": "^TYX",
       "source": "Perplexity Finance (Yahoo Finance indices)",
       "source_url": "https://finance.yahoo.com/quote/%5ETYX/"
@@ -127,28 +127,28 @@
   },
   "oil": {
     "wti": {
-      "price_usd": 81.11,
-      "change": 0.18,
-      "change_pct": 0.22,
-      "day_low": 79.89,
-      "day_high": 82.18,
-      "as_of": "2026-12-28",
+      "price_usd": 79.29,
+      "change": 1.86,
+      "change_pct": 2.4,
+      "day_low": 77.22,
+      "day_high": 79.29,
+      "as_of": "2026-12-31",
       "ticker": "CLUSD",
       "source": "Perplexity Finance market data",
       "source_url": "https://finance.yahoo.com/quote/CLUSD/"
     },
     "brent": {
-      "price_usd": 88.55,
-      "change": 0.33,
-      "change_pct": 0.37,
-      "day_low": 87.14,
-      "day_high": 89.4,
-      "as_of": "2026-12-28",
+      "price_usd": 87.47,
+      "change": 1.96,
+      "change_pct": 2.29,
+      "day_low": 85.3,
+      "day_high": 87.47,
+      "as_of": "2026-12-31",
       "ticker": "BZUSD",
       "source": "Perplexity Finance market data",
       "source_url": "https://finance.yahoo.com/quote/BZUSD/"
     },
-    "context": "Edging higher early Monday after the holiday: WTI is at $81.11 and Brent at $88.55. WTI has held around $81 since mid-December's $77 low but is still about 22% below late October's $104 peak.",
+    "context": "Rebounding about 2.3-2.4% on the last day of 2026 after a slide earlier in the week: WTI is at $79.29 and Brent at $87.47. WTI ends the year about 24% below late October's $104 peak.",
     "source": "Perplexity Finance market data",
     "source_url": "https://finance.yahoo.com/"
   },
@@ -157,28 +157,6 @@
       "date_range": "2027-01-26 to 2027-01-27",
       "decision_date": "2027-01-27",
       "market_implied_odds": [
-        {
-          "as_of": "2026-12-22",
-          "hold_pct": 17.3,
-          "hike_pct": 82.7,
-          "hike_25bp_pct": 82.7,
-          "hike_50bp_plus_pct": 0.0,
-          "cut_pct": 0.0,
-          "source": "CME FedWatch via Reuters/USA Today",
-          "source_url": "https://www.usatoday.com/story/business/2026/12/23/monthly-us-inflation-november/93359723007/",
-          "note": "82.7% January hike before the November PCE report"
-        },
-        {
-          "as_of": "2026-12-23",
-          "hold_pct": 15.0,
-          "hike_pct": 85.0,
-          "hike_25bp_pct": 85.0,
-          "hike_50bp_plus_pct": 0.0,
-          "cut_pct": 0.0,
-          "source": "CME FedWatch via Reuters",
-          "source_url": "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/",
-          "note": "85% for a 25bp January hike to 4.25-4.50% after core PCE rose to 3.4%"
-        },
         {
           "as_of": "2026-12-26",
           "hold_pct": 14.0,
@@ -200,9 +178,31 @@
           "source": "CME FedWatch via CNBC",
           "source_url": "https://www.cnbc.com/2026/12/28/dollar-euro-price-today-federal-reserve.html",
           "note": "85% for a 25bp January hike to 4.25-4.50%"
+        },
+        {
+          "as_of": "2026-12-29",
+          "hold_pct": 16.2,
+          "hike_pct": 83.8,
+          "hike_25bp_pct": 83.8,
+          "hike_50bp_plus_pct": 0.0,
+          "cut_pct": 0.0,
+          "source": "CME FedWatch via TechMoney Pulse",
+          "source_url": "https://techmoneypulse.com/fed-minutes-today-january-hike/",
+          "note": "83.8% in a December 29 morning snapshot, ahead of the December minutes"
+        },
+        {
+          "as_of": "2026-12-30",
+          "hold_pct": 15.0,
+          "hike_pct": 85.0,
+          "hike_25bp_pct": 85.0,
+          "hike_50bp_plus_pct": 0.0,
+          "cut_pct": 0.0,
+          "source": "CME FedWatch via TheStreet",
+          "source_url": "https://pro.thestreet.com/market-commentary/fed-minutes-almost-all-see-more-hikes-but-they-dont-say-when",
+          "note": "85% after the December minutes (unchanged); 61% odds of a cumulative 50bp by March"
         }
       ],
-      "consensus_note": "A second straight quarter-point hike on January 27, to 4.25%-4.50%, remains the base case. CME FedWatch has held near 85% since core PCE rose to 3.4% on December 23, and prediction markets put it at about 88-89%. Futures put roughly 62% odds on a cumulative 50bp of hikes by March. Next tests: the December FOMC minutes (Dec 30), the December jobs report (Jan 8) and December CPI (Jan 13).",
+      "consensus_note": "A second straight quarter-point hike on January 27, to 4.25%-4.50%, remains the base case at about 85% (CME FedWatch), unchanged after the December minutes. The minutes showed 'almost all participants' expect further hikes, and a couple saw merit in a half-point move. Futures price about 55bp of hikes through November 2027 and 61% odds of 50bp by March. Next tests: the December jobs report (Jan 8) and December CPI (Jan 13).",
       "economist_forecast": "Goldman Sachs now expects a final hike in January (previously March). BofA, Deutsche Bank and J.P. Morgan expect hikes in January and March (to 4.50%-4.75%); Barclays and UBS see one more in January; Morgan Stanley and Nomura see one in March; Citigroup expects cuts in the second half of 2027.",
       "economist_forecast_source_url": "https://www.morningstar.com/news/dow-jones/202612161237/us-treasury-yields-little-changed-as-inflation-risks-tech-concerns-prevail",
       "odds_sources": [
@@ -393,15 +393,23 @@
         {
           "source": "CME FedWatch via CNBC",
           "source_url": "https://www.cnbc.com/2026/12/28/dollar-euro-price-today-federal-reserve.html"
+        },
+        {
+          "source": "CME FedWatch via TechMoney Pulse",
+          "source_url": "https://techmoneypulse.com/fed-minutes-today-january-hike/"
+        },
+        {
+          "source": "CME FedWatch via TheStreet",
+          "source_url": "https://pro.thestreet.com/market-commentary/fed-minutes-almost-all-see-more-hikes-but-they-dont-say-when"
         }
       ],
       "year_end_odds": {
         "at_least_one_hike_pct": null,
         "at_least_one_cut_pct": null,
-        "as_of": "2026-12-09",
-        "note": "Now tracking end-2027. No direct 'at least one hike' probability was published; after the decision, futures priced about 53bp of hikes through the November 2027 meeting (a little over two quarter-point moves), close to the Fed's median dot of 4.625%.",
+        "as_of": "2026-12-30",
+        "note": "Tracking end-2027. No direct 'at least one hike' probability is published; after the December minutes, futures priced about 55bp of hikes through the November 2027 meeting (about 2.2 quarter-point moves), down from 58bp the day before.",
         "source": "CME FedWatch via TheStreet",
-        "source_url": "https://pro.thestreet.com/stock-market-today/2026-12-09"
+        "source_url": "https://pro.thestreet.com/market-commentary/fed-minutes-almost-all-see-more-hikes-but-they-dont-say-when"
       }
     },
     "upcoming_calendar": [
@@ -418,13 +426,21 @@
     "year_end_odds": {
       "at_least_one_hike_pct": null,
       "at_least_one_cut_pct": null,
-      "as_of": "2026-12-09",
-      "note": "Now tracking end-2027. No direct 'at least one hike' probability was published; after the decision, futures priced about 53bp of hikes through the November 2027 meeting (a little over two quarter-point moves), close to the Fed's median dot of 4.625%.",
+      "as_of": "2026-12-30",
+      "note": "Tracking end-2027. No direct 'at least one hike' probability is published; after the December minutes, futures priced about 55bp of hikes through the November 2027 meeting (about 2.2 quarter-point moves), down from 58bp the day before.",
       "source": "CME FedWatch via TheStreet",
-      "source_url": "https://pro.thestreet.com/stock-market-today/2026-12-09"
+      "source_url": "https://pro.thestreet.com/market-commentary/fed-minutes-almost-all-see-more-hikes-but-they-dont-say-when"
     }
   },
   "fed_news": [
+    {
+      "date": "2026-12-30",
+      "headline": "December FOMC minutes: 'almost all' officials see further rate hikes, a couple open to half-point moves",
+      "summary": "Minutes of the December 8-9 meeting showed all participants backed the quarter-point hike and almost all expect more increases; a couple saw merit in a 50bp step if inflation fails to improve. January hike odds held at 85%.",
+      "source": "Federal Reserve; CNBC",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+      "source_url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
+    },
     {
       "date": "2026-12-27",
       "headline": "Trump calls the Fed the 'most dangerous enemy' of the U.S., demands lower rates",

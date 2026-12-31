@@ -1,6 +1,6 @@
 {
   "note": "Static snapshot of published Reuters economist poll results and market-implied odds context. Refreshed periodically by the maintainer (not live-fetched at runtime) because no free real-time API exists for Reuters/FactSet consensus data. Each entry cites its source article.",
-  "last_curated": "2026-12-24",
+  "last_curated": "2026-12-31",
   "snapshots": [
     {
       "poll_date": "2026-03-26",
@@ -587,6 +587,21 @@
       "urls": [
         "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/",
         "https://www.usatoday.com/story/business/2026/12/23/monthly-us-inflation-november/93359723007/"
+      ]
+    },
+    {
+      "as_of": "2026-12-30",
+      "meeting": "2027-01-27",
+      "hike_odds_pct": 85.0,
+      "hold_odds_pct": 15.0,
+      "hike_25bp_pct": 85.0,
+      "hike_50bp_pct": 0.0,
+      "year_end_at_least_one_hike_pct": null,
+      "source": "CME FedWatch via TheStreet (after December minutes)",
+      "url": "https://pro.thestreet.com/market-commentary/fed-minutes-almost-all-see-more-hikes-but-they-dont-say-when",
+      "urls": [
+        "https://pro.thestreet.com/market-commentary/fed-minutes-almost-all-see-more-hikes-but-they-dont-say-when",
+        "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
       ]
     }
   ],

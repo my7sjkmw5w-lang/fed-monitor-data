@@ -1,6 +1,6 @@
 {
  "description": "Monthly history for dashboard trend tiles. CPI, core CPI and unemployment live in inflation_10y.json; Treasury yields in treasury_yields_20y.json.",
- "last_updated": "2026-12-28",
+ "last_updated": "2026-12-31",
  "series": {
   "sentiment_headline": {
    "label": "Consumer Sentiment Index",
@@ -3163,7 +3163,7 @@
      "value": 3.88
     },
     {
-     "date": "2026-12-23",
+     "date": "2026-12-28",
      "value": 4.14
     }
    ]
@@ -3700,8 +3700,8 @@
      "value": 83.35
     },
     {
-     "date": "2026-12-28",
-     "value": 81.11
+     "date": "2026-12-31",
+     "value": 79.29
     }
    ]
   },
@@ -4237,8 +4237,8 @@
      "value": 91.26
     },
     {
-     "date": "2026-12-28",
-     "value": 88.55
+     "date": "2026-12-31",
+     "value": 87.47
     }
    ]
   }
