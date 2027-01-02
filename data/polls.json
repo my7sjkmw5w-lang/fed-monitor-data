@@ -1,6 +1,6 @@
 {
   "note": "Static snapshot of published Reuters economist poll results and market-implied odds context. Refreshed periodically by the maintainer (not live-fetched at runtime) because no free real-time API exists for Reuters/FactSet consensus data. Each entry cites its source article.",
-  "last_curated": "2026-12-31",
+  "last_curated": "2027-01-01",
   "snapshots": [
     {
       "poll_date": "2026-03-26",
@@ -602,6 +602,21 @@
       "urls": [
         "https://pro.thestreet.com/market-commentary/fed-minutes-almost-all-see-more-hikes-but-they-dont-say-when",
         "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
+      ]
+    },
+    {
+      "as_of": "2026-12-31",
+      "meeting": "2027-01-27",
+      "hike_odds_pct": 87.3,
+      "hold_odds_pct": 12.7,
+      "hike_25bp_pct": 87.3,
+      "hike_50bp_pct": 0.0,
+      "year_end_at_least_one_hike_pct": null,
+      "source": "CME FedWatch via RTTNews",
+      "url": "https://www.rttnews.com/3726283/cryptos-rise-shrugging-off-hawkish-fomc-minutes.aspx",
+      "urls": [
+        "https://www.rttnews.com/3726283/cryptos-rise-shrugging-off-hawkish-fomc-minutes.aspx",
+        "https://www.cnbc.com/2026/12/31/stock-market-next-week-outlook-for-jan-4-8-2027.html"
       ]
     }
   ],
